@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "aws-activate-founders",
+    "program_name": "AWS Activate Founders",
+    "organization": "Amazon Web Services",
+    "funding_type": "service_credits",
+    "funding_amount_min": 1000,
+    "funding_amount_max": 5000,
+    "currency": "USD",
+    "funding_terms": "Starts at USD 1,000 in promotional credits. Selected startups can qualify for more.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Check AWS account and regional terms.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://aws.amazon.com/startups/credits/",
+    "official_evidence_urls": [
+      "https://aws.amazon.com/startups/credits/"
+    ],
+    "key_requirements": "Bootstrapped or self-funded, pre-Series B, founded within 10 years, with a Paid Tier AWS account.",
+    "limitations": "Previous Activate credits can limit eligibility. Charges beyond credit coverage remain payable.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "AWS service availability"
+  },
+  {
+    "id": "aws-activate-portfolio",
+    "program_name": "AWS Activate Portfolio",
+    "organization": "Amazon Web Services",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": 200000,
+    "currency": "USD",
+    "funding_terms": "Up to USD 200,000 in AWS promotional credits.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Check AWS account and regional terms.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://aws.amazon.com/startups/credits/",
+    "official_evidence_urls": [
+      "https://aws.amazon.com/startups/credits/"
+    ],
+    "key_requirements": "Pre-Series B startup founded within 10 years with a Paid Tier AWS account and an approved provider Org ID.",
+    "limitations": "Previous Activate credits affect eligibility. AI offers above the listed cap are invitation-only.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "AWS service availability"
+  },
+  {
+    "id": "google-cloud-start",
+    "program_name": "Google Cloud Startup Program — Start",
+    "organization": "Google Cloud",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": 2000,
+    "currency": "USD",
+    "funding_terms": "Up to USD 2,000 in Google Cloud credits.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Use a matching company domain and billing account.",
+    "eligible_stages": [
+      "mvp"
+    ],
+    "eligible_industries": [
+      "technology",
+      "software",
+      "ai"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://cloud.google.com/startup",
+    "official_evidence_urls": [
+      "https://cloud.google.com/startup",
+      "https://cloud.google.com/startup/faq"
+    ],
+    "key_requirements": "Founded within two years, working MVP, clear business model and plans to seek venture funding.",
+    "limitations": "Product exclusions apply. Check previous credits and current tier rules.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Google Cloud self-service regions"
+  },
+  {
+    "id": "google-cloud-scale",
+    "program_name": "Google Cloud Startup Program — Scale",
+    "organization": "Google Cloud",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": 200000,
+    "currency": "USD",
+    "funding_terms": "Up to USD 100,000 in year one and 20% coverage up to USD 100,000 in year two.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Use a matching company domain and billing account.",
+    "eligible_stages": [
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "software",
+      "ai"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://cloud.google.com/startup",
+    "official_evidence_urls": [
+      "https://cloud.google.com/startup",
+      "https://cloud.google.com/startup/faq"
+    ],
+    "key_requirements": "Verifiable pre-seed through Series A venture funding. Check company age and funding recency for the tier.",
+    "limitations": "Grants and loans do not meet the venture funding requirement.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Google Cloud self-service regions"
+  },
+  {
+    "id": "google-cloud-scale-ai",
+    "program_name": "Google Cloud Startup Program — Scale AI",
+    "organization": "Google Cloud",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": 350000,
+    "currency": "USD",
+    "funding_terms": "Up to USD 250,000 in year one and 20% coverage up to USD 100,000 in year two.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Use a matching company domain and billing account.",
+    "eligible_stages": [
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "ai"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://cloud.google.com/startup",
+    "official_evidence_urls": [
+      "https://cloud.google.com/startup",
+      "https://cloud.google.com/startup/faq"
+    ],
+    "key_requirements": "AI-first product with qualifying pre-seed through Series A venture funding.",
+    "limitations": "Check model and service coverage. Third-party model charges may be billed separately.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Google Cloud self-service regions"
+  },
+  {
+    "id": "microsoft-startups",
+    "program_name": "Microsoft for Startups",
+    "organization": "Microsoft",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": 150000,
+    "currency": "USD",
+    "funding_terms": "Higher-tier Azure credits up to USD 150,000 are referral-dependent.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Privately held, for-profit company headquartered where Azure is available.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "software",
+      "technology",
+      "ai"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application",
+    "official_evidence_urls": [
+      "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application",
+      "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/overview"
+    ],
+    "key_requirements": "Own the software product you are building. Below Series C and no more than USD 350,000 in lifetime free Azure credits.",
+    "limitations": "Applications without an investor code have a different offer. Validate current credit and service terms.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Azure service availability"
+  },
+  {
+    "id": "cloudflare-startups",
+    "program_name": "Cloudflare for Startups",
+    "organization": "Cloudflare",
+    "funding_type": "service_credits",
+    "funding_amount_min": 10000,
+    "funding_amount_max": 350000,
+    "currency": "USD",
+    "funding_terms": "Tiered usage credits for one year.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "For-profit company incorporated within 10 years.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "software",
+      "ai"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://www.cloudflare.com/startups/",
+    "official_evidence_urls": [
+      "https://www.cloudflare.com/startups/"
+    ],
+    "key_requirements": "Build a technology product and maintain a verifiable site, public social profile and matching company email.",
+    "limitations": "Check tier requirements for fundraising, Series B cap, usage exclusions and overages.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Cloudflare service availability"
+  },
+  {
+    "id": "mongodb-startups",
+    "program_name": "MongoDB for Startups",
+    "organization": "MongoDB",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": 15000,
+    "currency": "USD",
+    "funding_terms": "Up to USD 15,000 in Atlas usage credits. Voyage AI tokens have separate terms.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Confirm company and regional terms on the official application.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "software",
+      "technology",
+      "ai"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://www.mongodb.com/solutions/startups",
+    "official_evidence_urls": [
+      "https://www.mongodb.com/solutions/startups"
+    ],
+    "key_requirements": "Build one software product, be at most seven years old and Series B or earlier, and maintain an active website and LinkedIn page.",
+    "limitations": "Credit value varies by stage and investment partner. Prior maximum benefit excludes applicants.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "MongoDB service availability"
+  },
+  {
+    "id": "yc-winter-2027",
+    "program_name": "Y Combinator Winter 2027",
+    "organization": "Y Combinator",
+    "funding_type": "accelerator_investment",
+    "funding_amount_min": 500000,
+    "funding_amount_max": 500000,
+    "currency": "USD",
+    "funding_terms": "USD 500,000 across two SAFEs.",
+    "equity_required": true,
+    "equity_terms": "7% via the USD 125,000 SAFE, plus dilution from an uncapped USD 375,000 MFN SAFE.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": "No incorporation needed to apply. Participation requires an eligible parent in the US, Canada, Singapore or Cayman Islands.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://www.ycombinator.com/apply",
+    "official_evidence_urls": [
+      "https://www.ycombinator.com/apply",
+      "https://www.ycombinator.com/deal",
+      "https://www.ycombinator.com/faq"
+    ],
+    "key_requirements": "Online application. Solo founders can apply. In-person batch in San Francisco.",
+    "limitations": "Regular deadline passed November 2, 2026. Late submissions remain accepted with no promised decision date.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "ef-london-spring-2027",
+    "program_name": "Entrepreneurs First London — Spring 2027",
+    "organization": "Entrepreneurs First",
+    "funding_type": "accelerator_investment",
+    "funding_amount_min": 125000,
+    "funding_amount_max": 250000,
+    "currency": "USD",
+    "funding_terms": "If selected for investment, USD 125,000 with a conditional optional USD 125,000. The separate GBP 6,000 support payment is not included in the investment range.",
+    "equity_required": true,
+    "equity_terms": "Initial investment on 8% terms. The optional second investment uses an uncapped MFN SAFE.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": "Apply as an individual. Optional second investment requires Delaware C-corp incorporation and relocation to San Francisco.",
+    "eligible_stages": [
+      "idea",
+      "prototype"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": "2027-01-10",
+    "application_url": "https://apply.joinef.com/",
+    "official_evidence_urls": [
+      "https://apply.joinef.com/",
+      "https://www.joinef.com/faqs/london/"
+    ],
+    "key_requirements": "Full-time in-person London program. Apply as an individual even without a cofounder or company.",
+    "limitations": "Further investment requires committee approval. Check visa and KYC conditions.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "antler-us",
+    "program_name": "Antler US Residency",
+    "organization": "Antler",
+    "funding_type": "venture_investment",
+    "funding_amount_min": 500000,
+    "funding_amount_max": 1000000,
+    "currency": "USD",
+    "funding_terms": "Typical initial investment commitment for selected companies. Partner credits are separate.",
+    "equity_required": true,
+    "equity_terms": "Obtain the specific financing instrument and dilution terms with an offer.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": "No incorporated company needed on day one. Confirm investment-stage entity requirements.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://us.antler.co/",
+    "official_evidence_urls": [
+      "https://us.antler.co/",
+      "https://www.antler.co/cohort-start-dates/"
+    ],
+    "key_requirements": "In-person US residency. At least one cofounder must already have US work authorization.",
+    "limitations": "Residency does not guarantee investment. No visa sponsorship.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "eic-accelerator-grant",
+    "program_name": "EIC Accelerator — Grant Only",
+    "organization": "European Innovation Council",
+    "funding_type": "grant",
+    "funding_amount_min": null,
+    "funding_amount_max": 2500000,
+    "currency": "EUR",
+    "funding_terms": "Grant component is below EUR 2.5 million for eligible TRL 6–8 activities.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Eligible local SME or commitment to establish or relocate under the applicable call.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "deep tech"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+    "official_evidence_urls": [
+      "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
+    ],
+    "key_requirements": "Breakthrough innovation, high technical and commercial risk, and a short proposal before the full proposal.",
+    "limitations": "Grant-only support can be provided once under Horizon Europe 2021–2027. Full proposals have separate batching dates.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "EU and eligible Horizon Europe associated countries"
+  },
+  {
+    "id": "eic-step",
+    "program_name": "EIC STEP Scale Up",
+    "organization": "European Innovation Council",
+    "funding_type": "venture_investment",
+    "funding_amount_min": 10000000,
+    "funding_amount_max": 30000000,
+    "currency": "EUR",
+    "funding_terms": "Equity investment for a major financing round.",
+    "equity_required": true,
+    "equity_terms": "Direct equity. Percentage determined case by case.",
+    "eligible_countries": null,
+    "incorporation_requirements": "Established SME or small mid-cap in an eligible country.",
+    "eligible_stages": [
+      "growth"
+    ],
+    "eligible_industries": [
+      "deep tech",
+      "technology",
+      "climate",
+      "biotech"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en",
+    "official_evidence_urls": [
+      "https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en"
+    ],
+    "key_requirements": "Strategic technology scale-up and precommitment from one qualified investor for at least 20% of target round.",
+    "limitations": "Intended for major rounds. Consult current sector and country rules.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "EU and eligible Horizon Europe associated countries, excluding UK"
+  },
+  {
+    "id": "pakistan-startup-fund",
+    "program_name": "Pakistan Startup Fund",
+    "organization": "Ignite National Technology Fund",
+    "funding_type": "grant",
+    "funding_amount_min": 50000,
+    "funding_amount_max": 1000000,
+    "currency": "USD",
+    "funding_terms": "Non-equity grant of up to 30% of the total investment round.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "PK"
+    ],
+    "incorporation_requirements": "Incorporated in Pakistan for no more than 10 years and active on the FBR tax register.",
+    "eligible_stages": [
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://ignite.org.pk/pakistan-startup-fund/",
+    "official_evidence_urls": [
+      "https://ignite.org.pk/pakistan-startup-fund/"
+    ],
+    "key_requirements": "Innovation-driven or scalable venture with private investment secured or in advanced stages.",
+    "limitations": "No previous PSF award. The separate private investment can carry its own equity terms.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "PK"
+  },
+  {
+    "id": "nlnet-restack",
+    "program_name": "NLnet Restack — second call",
+    "organization": "NLnet Foundation",
+    "funding_type": "grant",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Competitive R&D grants for open internet infrastructure. Request a project budget under the current call rules.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Individuals and organizations may apply subject to the call-specific rules.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "open source",
+      "software",
+      "technology"
+    ],
+    "application_status": "open",
+    "application_deadline": "2027-01-03",
+    "application_url": "https://nlnet.nl/propose/",
+    "official_evidence_urls": [
+      "https://nlnet.nl/restack/",
+      "https://nlnet.nl/restack/eligibility/"
+    ],
+    "key_requirements": "Deliver open-source work within the call scope. The standard European-dimension route allocates at least 60% of funds to team members in Horizon Europe-eligible countries.",
+    "limitations": "Deadline is noon CET. Other ways to demonstrate the European dimension are assessed under the official eligibility rules.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Strong European dimension required"
+  },
+  {
+    "id": "thiel-fellowship",
+    "program_name": "Thiel Fellowship",
+    "organization": "Thiel Foundation",
+    "funding_type": "fellowship_grant",
+    "funding_amount_min": 250000,
+    "funding_amount_max": 250000,
+    "currency": "USD",
+    "funding_terms": "Paid over two years.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": "Founders can apply without an incorporated company.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://thielfellowship.org/faq/",
+    "official_evidence_urls": [
+      "https://thielfellowship.org/faq/"
+    ],
+    "key_requirements": "Applicant aged 22 or younger without a university degree. Show meaningful progress. Solo applicants are eligible.",
+    "limitations": "Selected applicants must leave school to take the fellowship.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "emergent-ventures",
+    "program_name": "Emergent Ventures",
+    "organization": "Mercatus Center",
+    "funding_type": "fellowship_grant",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Grant or fellowship award is project-specific.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": "Applications from individuals are accepted.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://mercatus.tfaforms.net/5099527",
+    "official_evidence_urls": [
+      "https://www.mercatus.org/emergent-ventures",
+      "https://mercatus.tfaforms.net/5099527"
+    ],
+    "key_requirements": "Aged 13 or older with an original, scalable idea for improving society.",
+    "limitations": "AI-written applications are rejected. The program allows AI proofreading only.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "amber-startup",
+    "program_name": "Amber Start-Up Grant",
+    "organization": "WomensNet",
+    "funding_type": "grant",
+    "funding_amount_min": 15000,
+    "funding_amount_max": 15000,
+    "currency": "USD",
+    "funding_terms": "Monthly startup grant of USD 15,000.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US",
+      "CA"
+    ],
+    "incorporation_requirements": "Business based in the US or Canada. Idea-stage applicants can apply.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://ambergrantsforwomen.com/get-an-amber-grant/apply-now/",
+    "official_evidence_urls": [
+      "https://ambergrantsforwomen.com/get-an-amber-grant/apply-now/",
+      "https://ambergrantsforwomen.com/about-us/faq-online-grants-for-women/"
+    ],
+    "key_requirements": "Woman applicant aged 18 or older, at least 50% women-owned, with revenue below USD 10,000.",
+    "limitations": "Standard USD 15 application fee. Monthly cutoff is the last day at 11:59:59 p.m. Eastern Time.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "US,CA"
+  },
+  {
+    "id": "venturewell-pioneer",
+    "program_name": "VentureWell E-Team Pioneer — Spring 2027",
+    "organization": "VentureWell",
+    "funding_type": "grant",
+    "funding_amount_min": 5000,
+    "funding_amount_max": 5000,
+    "currency": "USD",
+    "funding_terms": "Non-dilutive grant for student-led commercialization exploration.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "Apply through an eligible US institution.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp"
+    ],
+    "eligible_industries": [
+      "technology",
+      "deep tech",
+      "biotech",
+      "climate"
+    ],
+    "application_status": "open",
+    "application_deadline": "2027-01-25",
+    "application_url": "https://venturewell.org/e-team-program/",
+    "official_evidence_urls": [
+      "https://venturewell.org/e-team-program/",
+      "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+    ],
+    "key_requirements": "At least two students with institutional support and a science or technology invention aimed at a major problem.",
+    "limitations": "Grant is administered through the institution. Check required workshop attendance.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "US"
+  },
+  {
+    "id": "venturewell-propel",
+    "program_name": "VentureWell E-Team Propel — Spring 2027",
+    "organization": "VentureWell",
+    "funding_type": "grant",
+    "funding_amount_min": 20000,
+    "funding_amount_max": 20000,
+    "currency": "USD",
+    "funding_terms": "USD 20,000 in additional non-dilutive funding for eligible Pioneer graduates.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "Apply through an eligible US institution.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "technology",
+      "deep tech",
+      "biotech",
+      "climate"
+    ],
+    "application_status": "open",
+    "application_deadline": "2027-01-25",
+    "application_url": "https://venturewell.org/e-team-program/",
+    "official_evidence_urls": [
+      "https://venturewell.org/e-team-program/",
+      "https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/"
+    ],
+    "key_requirements": "Successfully complete Pioneer before applying for Propel.",
+    "limitations": "Grant route is restricted to prior participants. Training is part of the award.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "US"
+  },
+  {
+    "id": "rice-2027",
+    "program_name": "Rice Business Plan Competition 2027",
+    "organization": "Rice Alliance",
+    "funding_type": "competition",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Competitive prizes are award-specific and can include cash or investment.",
+    "equity_required": null,
+    "equity_terms": "Some prize structures involve investment. Review the current award terms.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": "Graduate-student startup from an eligible university program. Check the rules for entity and ownership terms.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": "2027-01-29",
+    "application_url": "https://rbpc.poetic.io/",
+    "official_evidence_urls": [
+      "https://rbpc.rice.edu/compete",
+      "https://rbpc.rice.edu/compete/important-dates",
+      "https://rbpc.rice.edu/eligibility"
+    ],
+    "key_requirements": "Graduate-student-led startup that meets the competition’s team, funding and revenue rules.",
+    "limitations": "Deadline 11:59 p.m. CST. In-person competition in Houston for invited teams.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "sba-microloan",
+    "program_name": "SBA Microloan Program",
+    "organization": "US Small Business Administration",
+    "funding_type": "loan",
+    "funding_amount_min": null,
+    "funding_amount_max": 50000,
+    "currency": "USD",
+    "funding_terms": "Loans up to USD 50,000 through SBA-approved intermediaries.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "US small businesses and certain nonprofit childcare centers.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://www.sba.gov/loans/microloans/",
+    "official_evidence_urls": [
+      "https://www.sba.gov/loans/microloans/"
+    ],
+    "key_requirements": "Apply to a local intermediary. Check credit, collateral and personal-guarantee requirements.",
+    "limitations": "Local lenders set terms and intake. Funds cannot pay existing debt or buy real estate.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "US"
+  },
+  {
+    "id": "uk-start-up-loan",
+    "program_name": "UK Start Up Loans",
+    "organization": "British Business Bank",
+    "funding_type": "loan",
+    "funding_amount_min": 500,
+    "funding_amount_max": 25000,
+    "currency": "GBP",
+    "funding_terms": "Personal business loan at 7.5% fixed interest, repayable over one to five years.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "GB"
+    ],
+    "incorporation_requirements": "UK-based business and UK-resident applicant with right to remain and be self-employed.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "open",
+    "application_deadline": null,
+    "application_url": "https://www.startuploans.co.uk/",
+    "official_evidence_urls": [
+      "https://www.gov.uk/business-finance-support/start-up-loans",
+      "https://www.startuploans.co.uk/"
+    ],
+    "key_requirements": "Applicant aged 18 or older, starting a business or trading for less than five years, unable to obtain suitable finance elsewhere.",
+    "limitations": "Personal repayment obligation. Check affordability and excluded uses.",
+    "last_verified": "2026-12-05",
+    "verification_status": "verified",
+    "geography_note": "GB"
+  },
+  {
+    "id": "techstars-nyc",
+    "program_name": "Techstars New York City — Spring 2027",
+    "organization": "Techstars",
+    "funding_type": "accelerator_investment",
+    "funding_amount_min": 220000,
+    "funding_amount_max": 220000,
+    "currency": "USD",
+    "funding_terms": "USD 220,000 total investment.",
+    "equity_required": true,
+    "equity_terms": "5% common equity plus dilution from an uncapped USD 200,000 MFN SAFE.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": null,
+    "eligible_stages": [
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "closed",
+    "application_deadline": "2026-11-18",
+    "application_url": "https://www.techstars.com/accelerators/nyc",
+    "official_evidence_urls": [
+      "https://www.techstars.com/accelerators/nyc"
+    ],
+    "key_requirements": "Founders can apply from anywhere. Selected founders must commit full-time.",
+    "limitations": "Listed cohort deadline passed. The March 2027 date is the program start.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "anthropic-startups",
+    "program_name": "Claude Startups",
+    "organization": "Anthropic",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "The direct cohort offers usage credits and product benefits.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": null,
+    "eligible_stages": null,
+    "eligible_industries": [
+      "ai",
+      "software"
+    ],
+    "application_status": "closed",
+    "application_deadline": null,
+    "application_url": "https://claude.com/programs/startups",
+    "official_evidence_urls": [
+      "https://claude.com/programs/startups"
+    ],
+    "key_requirements": "See official cohort rules when the next intake opens.",
+    "limitations": "Current direct cohort is full. Investor-network credits are a separate route.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": null
+  },
+  {
+    "id": "digitalocean-startups",
+    "program_name": "DigitalOcean Startups",
+    "organization": "DigitalOcean",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Service credits vary by partner and award.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": null,
+    "eligible_stages": [
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "software",
+      "ai"
+    ],
+    "application_status": "closed",
+    "application_deadline": null,
+    "application_url": "https://www.digitalocean.com/startups",
+    "official_evidence_urls": [
+      "https://www.digitalocean.com/startups"
+    ],
+    "key_requirements": "Targets product startups and prioritizes AI-native businesses. Prior credits and funding limits apply.",
+    "limitations": "Intake is paused. Existing awards remain active. Core credits exclude some usage.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": null
+  },
+  {
+    "id": "nvidia-inception",
+    "program_name": "NVIDIA Inception",
+    "organization": "NVIDIA",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Membership can give access to partner offers. Credit value is not a guaranteed award.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Check NVIDIA's current company requirements.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "ai"
+    ],
+    "application_status": "status_unknown",
+    "application_deadline": null,
+    "application_url": "https://www.nvidia.com/en-us/startups/",
+    "official_evidence_urls": [
+      "https://www.nvidia.com/en-us/startups/"
+    ],
+    "key_requirements": "Technology startup membership application, subject to NVIDIA criteria.",
+    "limitations": "Official page showed a maintenance message alongside an application link.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": null
+  },
+  {
+    "id": "nsf-seed-fund",
+    "program_name": "America’s Seed Fund SBIR/STTR",
+    "organization": "US National Science Foundation",
+    "funding_type": "grant",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Phase-specific R&D grant under an active solicitation.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "Check US small-business ownership and location requirements in the applicable solicitation.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "technology",
+      "deep tech"
+    ],
+    "application_status": "status_unknown",
+    "application_deadline": null,
+    "application_url": "https://seedfund.nsf.gov/solicitations/",
+    "official_evidence_urls": [
+      "https://seedfund.nsf.gov/solicitations/"
+    ],
+    "key_requirements": "Verify current solicitation and pitch routing before preparing a proposal.",
+    "limitations": "Current intake was not established from the reviewed solicitation index.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": "US"
+  },
+  {
+    "id": "mit-sandbox",
+    "program_name": "MIT Sandbox — Fall 2026",
+    "organization": "Massachusetts Institute of Technology",
+    "funding_type": "grant",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Student seed funding subject to budget approval and program rules.",
+    "equity_required": null,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "MIT student program with student-led eligibility.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "closed",
+    "application_deadline": "2026-09-14",
+    "application_url": "https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/",
+    "official_evidence_urls": [
+      "https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/",
+      "https://sandbox.mit.edu/programoverview"
+    ],
+    "key_requirements": "MIT student-founder eligibility and cohort application.",
+    "limitations": "Fall 2026 intake is closed. Later intake is tracked separately.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": "US"
+  }
+]

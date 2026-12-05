@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup Funding Finder | Grants, Accelerators and Credits | PhynixClub</title>
+<meta name="description" content="Find startup grants, accelerators, venture investment, loans and cloud credits. Compare geography, equity, eligibility and deadlines with links to official sources.">
+<meta property="og:title" content="Startup Funding Finder | PhynixClub">
+<meta property="og:description" content="Find startup grants, accelerators, venture investment, loans and cloud credits. Compare geography, equity, eligibility and deadlines with links to official sources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mr-arbab.github.io/global-startup-funding/">
+<link rel="canonical" href="https://mr-arbab.github.io/global-startup-funding/">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header><div class="wrap bar"><a href="./">Startup Funding Finder</a><nav aria-label="Project links"><a href="https://github.com/mr-arbab/global-startup-funding">GitHub</a> <a href="https://github.com/mr-arbab/global-startup-funding/tree/main/skills/startup-funding">Agent Skill</a> <a href="https://joinphynixclub.com/explore/resources">PhynixClub Resources</a></nav></div></header>
+<main class="wrap">
+<section class="intro">
+<h1>Which startup funding opportunities may I qualify for?</h1>
+<p>Find grants, accelerators, loans, venture investment and cloud credits. Compare application status, equity terms and official requirements before you apply.</p>
+</section>
+<form id="filters" aria-label="Filter funding opportunities" hidden>
+<label>Search <input name="q" type="search" maxlength="120" placeholder="Program or keyword"></label>
+<label>Country or registration location<select name="country"><option value="">Any</option><option value="AF">Afghanistan</option><option value="AL">Albania</option><option value="DZ">Algeria</option><option value="AD">Andorra</option><option value="AO">Angola</option><option value="AG">Antigua &amp; Barbuda</option><option value="AR">Argentina</option><option value="AM">Armenia</option><option value="AU">Australia</option><option value="AT">Austria</option><option value="AZ">Azerbaijan</option><option value="BS">Bahamas</option><option value="BH">Bahrain</option><option value="BD">Bangladesh</option><option value="BB">Barbados</option><option value="BY">Belarus</option><option value="BE">Belgium</option><option value="BZ">Belize</option><option value="BJ">Benin</option><option value="BT">Bhutan</option><option value="BO">Bolivia</option><option value="BA">Bosnia &amp; Herzegovina</option><option value="BW">Botswana</option><option value="BR">Brazil</option><option value="BN">Brunei</option><option value="BG">Bulgaria</option><option value="BF">Burkina Faso</option><option value="BI">Burundi</option><option value="KH">Cambodia</option><option value="CM">Cameroon</option><option value="CA">Canada</option><option value="CV">Cape Verde</option><option value="CF">Central African Republic</option><option value="TD">Chad</option><option value="CL">Chile</option><option value="CN">China</option><option value="CO">Colombia</option><option value="KM">Comoros</option><option value="CG">Congo - Brazzaville</option><option value="CD">Congo - Kinshasa</option><option value="CR">Costa Rica</option><option value="CI">Côte d’Ivoire</option><option value="HR">Croatia</option><option value="CU">Cuba</option><option value="CY">Cyprus</option><option value="CZ">Czechia</option><option value="DK">Denmark</option><option value="DJ">Djibouti</option><option value="DM">Dominica</option><option value="DO">Dominican Republic</option><option value="EC">Ecuador</option><option value="EG">Egypt</option><option value="SV">El Salvador</option><option value="GQ">Equatorial Guinea</option><option value="ER">Eritrea</option><option value="EE">Estonia</option><option value="SZ">Eswatini</option><option value="ET">Ethiopia</option><option value="FJ">Fiji</option><option value="FI">Finland</option><option value="FR">France</option><option value="GA">Gabon</option><option value="GM">Gambia</option><option value="GE">Georgia</option><option value="DE">Germany</option><option value="GH">Ghana</option><option value="GR">Greece</option><option value="GD">Grenada</option><option value="GT">Guatemala</option><option value="GN">Guinea</option><option value="GW">Guinea-Bissau</option><option value="GY">Guyana</option><option value="HT">Haiti</option><option value="HN">Honduras</option><option value="HU">Hungary</option><option value="IS">Iceland</option><option value="IN">India</option><option value="ID">Indonesia</option><option value="IR">Iran</option><option value="IQ">Iraq</option><option value="IE">Ireland</option><option value="IL">Israel</option><option value="IT">Italy</option><option value="JM">Jamaica</option><option value="JP">Japan</option><option value="JO">Jordan</option><option value="KZ">Kazakhstan</option><option value="KE">Kenya</option><option value="KI">Kiribati</option><option value="XK">Kosovo</option><option value="KW">Kuwait</option><option value="KG">Kyrgyzstan</option><option value="LA">Laos</option><option value="LV">Latvia</option><option value="LB">Lebanon</option><option value="LS">Lesotho</option><option value="LR">Liberia</option><option value="LY">Libya</option><option value="LI">Liechtenstein</option><option value="LT">Lithuania</option><option value="LU">Luxembourg</option><option value="MG">Madagascar</option><option value="MW">Malawi</option><option value="MY">Malaysia</option><option value="MV">Maldives</option><option value="ML">Mali</option><option value="MT">Malta</option><option value="MH">Marshall Islands</option><option value="MR">Mauritania</option><option value="MU">Mauritius</option><option value="MX">Mexico</option><option value="FM">Micronesia</option><option value="MD">Moldova</option><option value="MC">Monaco</option><option value="MN">Mongolia</option><option value="ME">Montenegro</option><option value="MA">Morocco</option><option value="MZ">Mozambique</option><option value="MM">Myanmar (Burma)</option><option value="NA">Namibia</option><option value="NR">Nauru</option><option value="NP">Nepal</option><option value="NL">Netherlands</option><option value="NZ">New Zealand</option><option value="NI">Nicaragua</option><option value="NE">Niger</option><option value="NG">Nigeria</option><option value="KP">North Korea</option><option value="MK">North Macedonia</option><option value="NO">Norway</option><option value="OM">Oman</option><option value="PK">Pakistan</option><option value="PW">Palau</option><option value="PS">Palestinian Territories</option><option value="PA">Panama</option><option value="PG">Papua New Guinea</option><option value="PY">Paraguay</option><option value="PE">Peru</option><option value="PH">Philippines</option><option value="PL">Poland</option><option value="PT">Portugal</option><option value="QA">Qatar</option><option value="RO">Romania</option><option value="RU">Russia</option><option value="RW">Rwanda</option><option value="WS">Samoa</option><option value="SM">San Marino</option><option value="ST">São Tomé &amp; Príncipe</option><option value="SA">Saudi Arabia</option><option value="SN">Senegal</option><option value="RS">Serbia</option><option value="SC">Seychelles</option><option value="SL">Sierra Leone</option><option value="SG">Singapore</option><option value="SK">Slovakia</option><option value="SI">Slovenia</option><option value="SB">Solomon Islands</option><option value="SO">Somalia</option><option value="ZA">South Africa</option><option value="KR">South Korea</option><option value="SS">South Sudan</option><option value="ES">Spain</option><option value="LK">Sri Lanka</option><option value="KN">St. Kitts &amp; Nevis</option><option value="LC">St. Lucia</option><option value="VC">St. Vincent &amp; Grenadines</option><option value="SD">Sudan</option><option value="SR">Suriname</option><option value="SE">Sweden</option><option value="CH">Switzerland</option><option value="SY">Syria</option><option value="TW">Taiwan</option><option value="TJ">Tajikistan</option><option value="TZ">Tanzania</option><option value="TH">Thailand</option><option value="TL">Timor-Leste</option><option value="TG">Togo</option><option value="TO">Tonga</option><option value="TT">Trinidad &amp; Tobago</option><option value="TN">Tunisia</option><option value="TR">Türkiye</option><option value="TM">Turkmenistan</option><option value="TV">Tuvalu</option><option value="UG">Uganda</option><option value="UA">Ukraine</option><option value="AE">United Arab Emirates</option><option value="GB">United Kingdom</option><option value="US">United States</option><option value="UY">Uruguay</option><option value="UZ">Uzbekistan</option><option value="VU">Vanuatu</option><option value="VA">Vatican City</option><option value="VE">Venezuela</option><option value="VN">Vietnam</option><option value="YE">Yemen</option><option value="ZM">Zambia</option><option value="ZW">Zimbabwe</option></select></label>
+<label>Startup stage<select name="stage"><option value="">Any</option><option value="early">Early</option><option value="growth">Growth</option><option value="idea">Idea</option><option value="mvp">MVP</option><option value="prototype">Prototype</option></select></label>
+<label>Industry<select name="industry"><option value="">Any</option><option value="ai">AI</option><option value="biotech">Biotech</option><option value="climate">Climate</option><option value="deep tech">Deep tech</option><option value="open source">Open source</option><option value="software">Software</option><option value="technology">Technology</option></select></label>
+<label>Funding type<select name="type"><option value="">Any</option><option value="grant">Cash grant</option><option value="fellowship_grant">Fellowship or grant</option><option value="loan">Repayable loan</option><option value="service_credits">Service credits</option><option value="accelerator_investment">Accelerator investment</option><option value="venture_investment">Venture investment</option><option value="competition">Competition prize</option></select></label>
+<label>Equity preference<select name="equity"><option value="">Any</option><option value="none">No equity required</option><option value="required">Equity required</option><option value="non-dilutive cash">Non-dilutive cash grants only</option></select></label>
+<label>Application status<select name="status"><option value="">Any</option><option value="open">Open</option><option value="rolling">Rolling applications</option><option value="upcoming">Upcoming</option><option value="closed">Closed</option><option value="status_unknown">Status unknown</option></select></label>
+<button type="reset">Clear filters</button>
+</form>
+<section id="results" tabindex="-1" aria-labelledby="results-title">
+<div class="results-heading"><h2 id="results-title">Startup funding directory</h2>
+<div class="downloads"><a href="data/opportunities.csv" download>Download CSV</a><a href="data/opportunities.json" download>Download JSON</a></div></div>
+<p>Evidence snapshot <time datetime="2026-12-05">2026-12-05</time>. Credit awards cover eligible services. Loans require repayment. A potential match still requires the program’s own eligibility checks.</p>
+<p id="status" role="status">29 opportunities shown</p>
+<noscript><p>Browse the complete directory below. JavaScript enables filters.</p></noscript>
+<section data-directory><h3>Verified application routes</h3><div class="cards"><article class="card" id="aws-activate-founders" data-id="aws-activate-founders" data-record="{&quot;id&quot;:&quot;aws-activate-founders&quot;,&quot;program_name&quot;:&quot;AWS Activate Founders&quot;,&quot;organization&quot;:&quot;Amazon Web Services&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:1000,&quot;funding_amount_max&quot;:5000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Starts at USD 1,000 in promotional credits. Selected startups can qualify for more.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Check AWS account and regional terms.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://aws.amazon.com/startups/credits/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://aws.amazon.com/startups/credits/&quot;],&quot;key_requirements&quot;:&quot;Bootstrapped or self-funded, pre-Series B, founded within 10 years, with a Paid Tier AWS account.&quot;,&quot;limitations&quot;:&quot;Previous Activate credits can limit eligibility. Charges beyond credit coverage remain payable.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;AWS service availability&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>AWS Activate Founders</h3>
+<p class="support">Amazon Web Services · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Starts at USD 1,000 in promotional credits. Selected startups can qualify for more.</dd>
+<dt>Geography</dt><dd>AWS service availability</dd>
+<dt>Incorporation</dt><dd>Check AWS account and regional terms.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Bootstrapped or self-funded, pre-Series B, founded within 10 years, with a Paid Tier AWS account.</dd>
+<dt>Limitations</dt><dd>Previous Activate credits can limit eligibility. Charges beyond credit coverage remain payable.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://aws.amazon.com/startups/credits/">Official application route</a> <a href="https://aws.amazon.com/startups/credits/">Official evidence 1</a></div>
+</article>
+<article class="card" id="aws-activate-portfolio" data-id="aws-activate-portfolio" data-record="{&quot;id&quot;:&quot;aws-activate-portfolio&quot;,&quot;program_name&quot;:&quot;AWS Activate Portfolio&quot;,&quot;organization&quot;:&quot;Amazon Web Services&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:200000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Up to USD 200,000 in AWS promotional credits.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Check AWS account and regional terms.&quot;,&quot;eligible_stages&quot;:[&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://aws.amazon.com/startups/credits/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://aws.amazon.com/startups/credits/&quot;],&quot;key_requirements&quot;:&quot;Pre-Series B startup founded within 10 years with a Paid Tier AWS account and an approved provider Org ID.&quot;,&quot;limitations&quot;:&quot;Previous Activate credits affect eligibility. AI offers above the listed cap are invitation-only.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;AWS service availability&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>AWS Activate Portfolio</h3>
+<p class="support">Amazon Web Services · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Up to USD 200,000 in AWS promotional credits.</dd>
+<dt>Geography</dt><dd>AWS service availability</dd>
+<dt>Incorporation</dt><dd>Check AWS account and regional terms.</dd>
+<dt>Stages and industries</dt><dd>Prototype, MVP, Early, Growth · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Pre-Series B startup founded within 10 years with a Paid Tier AWS account and an approved provider Org ID.</dd>
+<dt>Limitations</dt><dd>Previous Activate credits affect eligibility. AI offers above the listed cap are invitation-only.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://aws.amazon.com/startups/credits/">Official application route</a> <a href="https://aws.amazon.com/startups/credits/">Official evidence 1</a></div>
+</article>
+<article class="card" id="google-cloud-start" data-id="google-cloud-start" data-record="{&quot;id&quot;:&quot;google-cloud-start&quot;,&quot;program_name&quot;:&quot;Google Cloud Startup Program — Start&quot;,&quot;organization&quot;:&quot;Google Cloud&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:2000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Up to USD 2,000 in Google Cloud credits.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Use a matching company domain and billing account.&quot;,&quot;eligible_stages&quot;:[&quot;mvp&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;software&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://cloud.google.com/startup&quot;,&quot;official_evidence_urls&quot;:[&quot;https://cloud.google.com/startup&quot;,&quot;https://cloud.google.com/startup/faq&quot;],&quot;key_requirements&quot;:&quot;Founded within two years, working MVP, clear business model and plans to seek venture funding.&quot;,&quot;limitations&quot;:&quot;Product exclusions apply. Check previous credits and current tier rules.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Google Cloud self-service regions&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Google Cloud Startup Program — Start</h3>
+<p class="support">Google Cloud · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Up to USD 2,000 in Google Cloud credits.</dd>
+<dt>Geography</dt><dd>Google Cloud self-service regions</dd>
+<dt>Incorporation</dt><dd>Use a matching company domain and billing account.</dd>
+<dt>Stages and industries</dt><dd>MVP · Technology, Software, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Founded within two years, working MVP, clear business model and plans to seek venture funding.</dd>
+<dt>Limitations</dt><dd>Product exclusions apply. Check previous credits and current tier rules.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://cloud.google.com/startup">Official application route</a> <a href="https://cloud.google.com/startup">Official evidence 1</a> <a href="https://cloud.google.com/startup/faq">Official evidence 2</a></div>
+</article>
+<article class="card" id="google-cloud-scale" data-id="google-cloud-scale" data-record="{&quot;id&quot;:&quot;google-cloud-scale&quot;,&quot;program_name&quot;:&quot;Google Cloud Startup Program — Scale&quot;,&quot;organization&quot;:&quot;Google Cloud&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:200000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Up to USD 100,000 in year one and 20% coverage up to USD 100,000 in year two.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Use a matching company domain and billing account.&quot;,&quot;eligible_stages&quot;:[&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;software&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://cloud.google.com/startup&quot;,&quot;official_evidence_urls&quot;:[&quot;https://cloud.google.com/startup&quot;,&quot;https://cloud.google.com/startup/faq&quot;],&quot;key_requirements&quot;:&quot;Verifiable pre-seed through Series A venture funding. Check company age and funding recency for the tier.&quot;,&quot;limitations&quot;:&quot;Grants and loans do not meet the venture funding requirement.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Google Cloud self-service regions&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Google Cloud Startup Program — Scale</h3>
+<p class="support">Google Cloud · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Up to USD 100,000 in year one and 20% coverage up to USD 100,000 in year two.</dd>
+<dt>Geography</dt><dd>Google Cloud self-service regions</dd>
+<dt>Incorporation</dt><dd>Use a matching company domain and billing account.</dd>
+<dt>Stages and industries</dt><dd>MVP, Early, Growth · Technology, Software, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Verifiable pre-seed through Series A venture funding. Check company age and funding recency for the tier.</dd>
+<dt>Limitations</dt><dd>Grants and loans do not meet the venture funding requirement.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://cloud.google.com/startup">Official application route</a> <a href="https://cloud.google.com/startup">Official evidence 1</a> <a href="https://cloud.google.com/startup/faq">Official evidence 2</a></div>
+</article>
+<article class="card" id="google-cloud-scale-ai" data-id="google-cloud-scale-ai" data-record="{&quot;id&quot;:&quot;google-cloud-scale-ai&quot;,&quot;program_name&quot;:&quot;Google Cloud Startup Program — Scale AI&quot;,&quot;organization&quot;:&quot;Google Cloud&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:350000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Up to USD 250,000 in year one and 20% coverage up to USD 100,000 in year two.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Use a matching company domain and billing account.&quot;,&quot;eligible_stages&quot;:[&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;ai&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://cloud.google.com/startup&quot;,&quot;official_evidence_urls&quot;:[&quot;https://cloud.google.com/startup&quot;,&quot;https://cloud.google.com/startup/faq&quot;],&quot;key_requirements&quot;:&quot;AI-first product with qualifying pre-seed through Series A venture funding.&quot;,&quot;limitations&quot;:&quot;Check model and service coverage. Third-party model charges may be billed separately.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Google Cloud self-service regions&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Google Cloud Startup Program — Scale AI</h3>
+<p class="support">Google Cloud · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Up to USD 250,000 in year one and 20% coverage up to USD 100,000 in year two.</dd>
+<dt>Geography</dt><dd>Google Cloud self-service regions</dd>
+<dt>Incorporation</dt><dd>Use a matching company domain and billing account.</dd>
+<dt>Stages and industries</dt><dd>MVP, Early, Growth · AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>AI-first product with qualifying pre-seed through Series A venture funding.</dd>
+<dt>Limitations</dt><dd>Check model and service coverage. Third-party model charges may be billed separately.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://cloud.google.com/startup">Official application route</a> <a href="https://cloud.google.com/startup">Official evidence 1</a> <a href="https://cloud.google.com/startup/faq">Official evidence 2</a></div>
+</article>
+<article class="card" id="microsoft-startups" data-id="microsoft-startups" data-record="{&quot;id&quot;:&quot;microsoft-startups&quot;,&quot;program_name&quot;:&quot;Microsoft for Startups&quot;,&quot;organization&quot;:&quot;Microsoft&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:150000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Higher-tier Azure credits up to USD 150,000 are referral-dependent.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Privately held, for-profit company headquartered where Azure is available.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;software&quot;,&quot;technology&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application&quot;,&quot;official_evidence_urls&quot;:[&quot;https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application&quot;,&quot;https://learn.microsoft.com/en-us/startups/microsoft-for-startups/overview&quot;],&quot;key_requirements&quot;:&quot;Own the software product you are building. Below Series C and no more than USD 350,000 in lifetime free Azure credits.&quot;,&quot;limitations&quot;:&quot;Applications without an investor code have a different offer. Validate current credit and service terms.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Azure service availability&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Microsoft for Startups</h3>
+<p class="support">Microsoft · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Higher-tier Azure credits up to USD 150,000 are referral-dependent.</dd>
+<dt>Geography</dt><dd>Azure service availability</dd>
+<dt>Incorporation</dt><dd>Privately held, for-profit company headquartered where Azure is available.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early, Growth · Software, Technology, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Own the software product you are building. Below Series C and no more than USD 350,000 in lifetime free Azure credits.</dd>
+<dt>Limitations</dt><dd>Applications without an investor code have a different offer. Validate current credit and service terms.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application">Official application route</a> <a href="https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application">Official evidence 1</a> <a href="https://learn.microsoft.com/en-us/startups/microsoft-for-startups/overview">Official evidence 2</a></div>
+</article>
+<article class="card" id="cloudflare-startups" data-id="cloudflare-startups" data-record="{&quot;id&quot;:&quot;cloudflare-startups&quot;,&quot;program_name&quot;:&quot;Cloudflare for Startups&quot;,&quot;organization&quot;:&quot;Cloudflare&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:10000,&quot;funding_amount_max&quot;:350000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Tiered usage credits for one year.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;For-profit company incorporated within 10 years.&quot;,&quot;eligible_stages&quot;:[&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;software&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.cloudflare.com/startups/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.cloudflare.com/startups/&quot;],&quot;key_requirements&quot;:&quot;Build a technology product and maintain a verifiable site, public social profile and matching company email.&quot;,&quot;limitations&quot;:&quot;Check tier requirements for fundraising, Series B cap, usage exclusions and overages.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Cloudflare service availability&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Cloudflare for Startups</h3>
+<p class="support">Cloudflare · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Tiered usage credits for one year.</dd>
+<dt>Geography</dt><dd>Cloudflare service availability</dd>
+<dt>Incorporation</dt><dd>For-profit company incorporated within 10 years.</dd>
+<dt>Stages and industries</dt><dd>Prototype, MVP, Early, Growth · Technology, Software, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Build a technology product and maintain a verifiable site, public social profile and matching company email.</dd>
+<dt>Limitations</dt><dd>Check tier requirements for fundraising, Series B cap, usage exclusions and overages.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.cloudflare.com/startups/">Official application route</a> <a href="https://www.cloudflare.com/startups/">Official evidence 1</a></div>
+</article>
+<article class="card" id="mongodb-startups" data-id="mongodb-startups" data-record="{&quot;id&quot;:&quot;mongodb-startups&quot;,&quot;program_name&quot;:&quot;MongoDB for Startups&quot;,&quot;organization&quot;:&quot;MongoDB&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:15000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Up to USD 15,000 in Atlas usage credits. Voyage AI tokens have separate terms.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Confirm company and regional terms on the official application.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;software&quot;,&quot;technology&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.mongodb.com/solutions/startups&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.mongodb.com/solutions/startups&quot;],&quot;key_requirements&quot;:&quot;Build one software product, be at most seven years old and Series B or earlier, and maintain an active website and LinkedIn page.&quot;,&quot;limitations&quot;:&quot;Credit value varies by stage and investment partner. Prior maximum benefit excludes applicants.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;MongoDB service availability&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>MongoDB for Startups</h3>
+<p class="support">MongoDB · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Up to USD 15,000 in Atlas usage credits. Voyage AI tokens have separate terms.</dd>
+<dt>Geography</dt><dd>MongoDB service availability</dd>
+<dt>Incorporation</dt><dd>Confirm company and regional terms on the official application.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early, Growth · Software, Technology, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Build one software product, be at most seven years old and Series B or earlier, and maintain an active website and LinkedIn page.</dd>
+<dt>Limitations</dt><dd>Credit value varies by stage and investment partner. Prior maximum benefit excludes applicants.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.mongodb.com/solutions/startups">Official application route</a> <a href="https://www.mongodb.com/solutions/startups">Official evidence 1</a></div>
+</article>
+<article class="card" id="yc-winter-2027" data-id="yc-winter-2027" data-record="{&quot;id&quot;:&quot;yc-winter-2027&quot;,&quot;program_name&quot;:&quot;Y Combinator Winter 2027&quot;,&quot;organization&quot;:&quot;Y Combinator&quot;,&quot;funding_type&quot;:&quot;accelerator_investment&quot;,&quot;funding_amount_min&quot;:500000,&quot;funding_amount_max&quot;:500000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;USD 500,000 across two SAFEs.&quot;,&quot;equity_required&quot;:true,&quot;equity_terms&quot;:&quot;7% via the USD 125,000 SAFE, plus dilution from an uncapped USD 375,000 MFN SAFE.&quot;,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:&quot;No incorporation needed to apply. Participation requires an eligible parent in the US, Canada, Singapore or Cayman Islands.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.ycombinator.com/apply&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.ycombinator.com/apply&quot;,&quot;https://www.ycombinator.com/deal&quot;,&quot;https://www.ycombinator.com/faq&quot;],&quot;key_requirements&quot;:&quot;Online application. Solo founders can apply. In-person batch in San Francisco.&quot;,&quot;limitations&quot;:&quot;Regular deadline passed November 2, 2026. Late submissions remain accepted with no promised decision date.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Y Combinator Winter 2027</h3>
+<p class="support">Y Combinator · Accelerator investment</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>USD 500,000 across two SAFEs.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>No incorporation needed to apply. Participation requires an eligible parent in the US, Canada, Singapore or Cayman Islands.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early, Growth · All</dd>
+<dt>Equity</dt><dd>7% via the USD 125,000 SAFE, plus dilution from an uncapped USD 375,000 MFN SAFE.</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Online application. Solo founders can apply. In-person batch in San Francisco.</dd>
+<dt>Limitations</dt><dd>Regular deadline passed November 2, 2026. Late submissions remain accepted with no promised decision date.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.ycombinator.com/apply">Official application route</a> <a href="https://www.ycombinator.com/apply">Official evidence 1</a> <a href="https://www.ycombinator.com/deal">Official evidence 2</a> <a href="https://www.ycombinator.com/faq">Official evidence 3</a></div>
+</article>
+<article class="card" id="ef-london-spring-2027" data-id="ef-london-spring-2027" data-record="{&quot;id&quot;:&quot;ef-london-spring-2027&quot;,&quot;program_name&quot;:&quot;Entrepreneurs First London — Spring 2027&quot;,&quot;organization&quot;:&quot;Entrepreneurs First&quot;,&quot;funding_type&quot;:&quot;accelerator_investment&quot;,&quot;funding_amount_min&quot;:125000,&quot;funding_amount_max&quot;:250000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;If selected for investment, USD 125,000 with a conditional optional USD 125,000. The separate GBP 6,000 support payment is not included in the investment range.&quot;,&quot;equity_required&quot;:true,&quot;equity_terms&quot;:&quot;Initial investment on 8% terms. The optional second investment uses an uncapped MFN SAFE.&quot;,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:&quot;Apply as an individual. Optional second investment requires Delaware C-corp incorporation and relocation to San Francisco.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:&quot;2027-01-10&quot;,&quot;application_url&quot;:&quot;https://apply.joinef.com/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://apply.joinef.com/&quot;,&quot;https://www.joinef.com/faqs/london/&quot;],&quot;key_requirements&quot;:&quot;Full-time in-person London program. Apply as an individual even without a cofounder or company.&quot;,&quot;limitations&quot;:&quot;Further investment requires committee approval. Check visa and KYC conditions.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Entrepreneurs First London — Spring 2027</h3>
+<p class="support">Entrepreneurs First · Accelerator investment</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>If selected for investment, USD 125,000 with a conditional optional USD 125,000. The separate GBP 6,000 support payment is not included in the investment range.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>Apply as an individual. Optional second investment requires Delaware C-corp incorporation and relocation to San Francisco.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype · All</dd>
+<dt>Equity</dt><dd>Initial investment on 8% terms. The optional second investment uses an uncapped MFN SAFE.</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>2027-01-10</dd>
+<dt>Requirements</dt><dd>Full-time in-person London program. Apply as an individual even without a cofounder or company.</dd>
+<dt>Limitations</dt><dd>Further investment requires committee approval. Check visa and KYC conditions.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://apply.joinef.com/">Official application route</a> <a href="https://apply.joinef.com/">Official evidence 1</a> <a href="https://www.joinef.com/faqs/london/">Official evidence 2</a></div>
+</article>
+<article class="card" id="antler-us" data-id="antler-us" data-record="{&quot;id&quot;:&quot;antler-us&quot;,&quot;program_name&quot;:&quot;Antler US Residency&quot;,&quot;organization&quot;:&quot;Antler&quot;,&quot;funding_type&quot;:&quot;venture_investment&quot;,&quot;funding_amount_min&quot;:500000,&quot;funding_amount_max&quot;:1000000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Typical initial investment commitment for selected companies. Partner credits are separate.&quot;,&quot;equity_required&quot;:true,&quot;equity_terms&quot;:&quot;Obtain the specific financing instrument and dilution terms with an offer.&quot;,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:&quot;No incorporated company needed on day one. Confirm investment-stage entity requirements.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://us.antler.co/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://us.antler.co/&quot;,&quot;https://www.antler.co/cohort-start-dates/&quot;],&quot;key_requirements&quot;:&quot;In-person US residency. At least one cofounder must already have US work authorization.&quot;,&quot;limitations&quot;:&quot;Residency does not guarantee investment. No visa sponsorship.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Antler US Residency</h3>
+<p class="support">Antler · Venture investment</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Typical initial investment commitment for selected companies. Partner credits are separate.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>No incorporated company needed on day one. Confirm investment-stage entity requirements.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP · All</dd>
+<dt>Equity</dt><dd>Obtain the specific financing instrument and dilution terms with an offer.</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>In-person US residency. At least one cofounder must already have US work authorization.</dd>
+<dt>Limitations</dt><dd>Residency does not guarantee investment. No visa sponsorship.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://us.antler.co/">Official application route</a> <a href="https://us.antler.co/">Official evidence 1</a> <a href="https://www.antler.co/cohort-start-dates/">Official evidence 2</a></div>
+</article>
+<article class="card" id="eic-accelerator-grant" data-id="eic-accelerator-grant" data-record="{&quot;id&quot;:&quot;eic-accelerator-grant&quot;,&quot;program_name&quot;:&quot;EIC Accelerator — Grant Only&quot;,&quot;organization&quot;:&quot;European Innovation Council&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:2500000,&quot;currency&quot;:&quot;EUR&quot;,&quot;funding_terms&quot;:&quot;Grant component is below EUR 2.5 million for eligible TRL 6–8 activities.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Eligible local SME or commitment to establish or relocate under the applicable call.&quot;,&quot;eligible_stages&quot;:[&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;deep tech&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en&quot;,&quot;official_evidence_urls&quot;:[&quot;https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en&quot;],&quot;key_requirements&quot;:&quot;Breakthrough innovation, high technical and commercial risk, and a short proposal before the full proposal.&quot;,&quot;limitations&quot;:&quot;Grant-only support can be provided once under Horizon Europe 2021–2027. Full proposals have separate batching dates.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;EU and eligible Horizon Europe associated countries&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>EIC Accelerator — Grant Only</h3>
+<p class="support">European Innovation Council · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Grant component is below EUR 2.5 million for eligible TRL 6–8 activities.</dd>
+<dt>Geography</dt><dd>EU and eligible Horizon Europe associated countries</dd>
+<dt>Incorporation</dt><dd>Eligible local SME or commitment to establish or relocate under the applicable call.</dd>
+<dt>Stages and industries</dt><dd>Prototype, MVP, Early, Growth · Technology, Deep tech</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Breakthrough innovation, high technical and commercial risk, and a short proposal before the full proposal.</dd>
+<dt>Limitations</dt><dd>Grant-only support can be provided once under Horizon Europe 2021–2027. Full proposals have separate batching dates.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en">Official application route</a> <a href="https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en">Official evidence 1</a></div>
+</article>
+<article class="card" id="eic-step" data-id="eic-step" data-record="{&quot;id&quot;:&quot;eic-step&quot;,&quot;program_name&quot;:&quot;EIC STEP Scale Up&quot;,&quot;organization&quot;:&quot;European Innovation Council&quot;,&quot;funding_type&quot;:&quot;venture_investment&quot;,&quot;funding_amount_min&quot;:10000000,&quot;funding_amount_max&quot;:30000000,&quot;currency&quot;:&quot;EUR&quot;,&quot;funding_terms&quot;:&quot;Equity investment for a major financing round.&quot;,&quot;equity_required&quot;:true,&quot;equity_terms&quot;:&quot;Direct equity. Percentage determined case by case.&quot;,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Established SME or small mid-cap in an eligible country.&quot;,&quot;eligible_stages&quot;:[&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;deep tech&quot;,&quot;technology&quot;,&quot;climate&quot;,&quot;biotech&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en&quot;,&quot;official_evidence_urls&quot;:[&quot;https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en&quot;],&quot;key_requirements&quot;:&quot;Strategic technology scale-up and precommitment from one qualified investor for at least 20% of target round.&quot;,&quot;limitations&quot;:&quot;Intended for major rounds. Consult current sector and country rules.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;EU and eligible Horizon Europe associated countries, excluding UK&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>EIC STEP Scale Up</h3>
+<p class="support">European Innovation Council · Venture investment</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Equity investment for a major financing round.</dd>
+<dt>Geography</dt><dd>EU and eligible Horizon Europe associated countries, excluding UK</dd>
+<dt>Incorporation</dt><dd>Established SME or small mid-cap in an eligible country.</dd>
+<dt>Stages and industries</dt><dd>Growth · Deep tech, Technology, Climate, Biotech</dd>
+<dt>Equity</dt><dd>Direct equity. Percentage determined case by case.</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Strategic technology scale-up and precommitment from one qualified investor for at least 20% of target round.</dd>
+<dt>Limitations</dt><dd>Intended for major rounds. Consult current sector and country rules.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en">Official application route</a> <a href="https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en">Official evidence 1</a></div>
+</article>
+<article class="card" id="pakistan-startup-fund" data-id="pakistan-startup-fund" data-record="{&quot;id&quot;:&quot;pakistan-startup-fund&quot;,&quot;program_name&quot;:&quot;Pakistan Startup Fund&quot;,&quot;organization&quot;:&quot;Ignite National Technology Fund&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:50000,&quot;funding_amount_max&quot;:1000000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Non-equity grant of up to 30% of the total investment round.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;PK&quot;],&quot;incorporation_requirements&quot;:&quot;Incorporated in Pakistan for no more than 10 years and active on the FBR tax register.&quot;,&quot;eligible_stages&quot;:[&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://ignite.org.pk/pakistan-startup-fund/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://ignite.org.pk/pakistan-startup-fund/&quot;],&quot;key_requirements&quot;:&quot;Innovation-driven or scalable venture with private investment secured or in advanced stages.&quot;,&quot;limitations&quot;:&quot;No previous PSF award. The separate private investment can carry its own equity terms.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;PK&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Pakistan Startup Fund</h3>
+<p class="support">Ignite National Technology Fund · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Non-equity grant of up to 30% of the total investment round.</dd>
+<dt>Geography</dt><dd>Pakistan</dd>
+<dt>Incorporation</dt><dd>Incorporated in Pakistan for no more than 10 years and active on the FBR tax register.</dd>
+<dt>Stages and industries</dt><dd>Early, Growth · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Innovation-driven or scalable venture with private investment secured or in advanced stages.</dd>
+<dt>Limitations</dt><dd>No previous PSF award. The separate private investment can carry its own equity terms.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://ignite.org.pk/pakistan-startup-fund/">Official application route</a> <a href="https://ignite.org.pk/pakistan-startup-fund/">Official evidence 1</a></div>
+</article>
+<article class="card" id="nlnet-restack" data-id="nlnet-restack" data-record="{&quot;id&quot;:&quot;nlnet-restack&quot;,&quot;program_name&quot;:&quot;NLnet Restack — second call&quot;,&quot;organization&quot;:&quot;NLnet Foundation&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Competitive R&amp;D grants for open internet infrastructure. Request a project budget under the current call rules.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Individuals and organizations may apply subject to the call-specific rules.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;open source&quot;,&quot;software&quot;,&quot;technology&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:&quot;2027-01-03&quot;,&quot;application_url&quot;:&quot;https://nlnet.nl/propose/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://nlnet.nl/restack/&quot;,&quot;https://nlnet.nl/restack/eligibility/&quot;],&quot;key_requirements&quot;:&quot;Deliver open-source work within the call scope. The standard European-dimension route allocates at least 60% of funds to team members in Horizon Europe-eligible countries.&quot;,&quot;limitations&quot;:&quot;Deadline is noon CET. Other ways to demonstrate the European dimension are assessed under the official eligibility rules.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Strong European dimension required&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>NLnet Restack — second call</h3>
+<p class="support">NLnet Foundation · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Competitive R&amp;D grants for open internet infrastructure. Request a project budget under the current call rules.</dd>
+<dt>Geography</dt><dd>Strong European dimension required</dd>
+<dt>Incorporation</dt><dd>Individuals and organizations may apply subject to the call-specific rules.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early, Growth · Open source, Software, Technology</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>2027-01-03</dd>
+<dt>Requirements</dt><dd>Deliver open-source work within the call scope. The standard European-dimension route allocates at least 60% of funds to team members in Horizon Europe-eligible countries.</dd>
+<dt>Limitations</dt><dd>Deadline is noon CET. Other ways to demonstrate the European dimension are assessed under the official eligibility rules.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://nlnet.nl/propose/">Official application route</a> <a href="https://nlnet.nl/restack/">Official evidence 1</a> <a href="https://nlnet.nl/restack/eligibility/">Official evidence 2</a></div>
+</article>
+<article class="card" id="thiel-fellowship" data-id="thiel-fellowship" data-record="{&quot;id&quot;:&quot;thiel-fellowship&quot;,&quot;program_name&quot;:&quot;Thiel Fellowship&quot;,&quot;organization&quot;:&quot;Thiel Foundation&quot;,&quot;funding_type&quot;:&quot;fellowship_grant&quot;,&quot;funding_amount_min&quot;:250000,&quot;funding_amount_max&quot;:250000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Paid over two years.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:&quot;Founders can apply without an incorporated company.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://thielfellowship.org/faq/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://thielfellowship.org/faq/&quot;],&quot;key_requirements&quot;:&quot;Applicant aged 22 or younger without a university degree. Show meaningful progress. Solo applicants are eligible.&quot;,&quot;limitations&quot;:&quot;Selected applicants must leave school to take the fellowship.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Thiel Fellowship</h3>
+<p class="support">Thiel Foundation · Fellowship or grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Paid over two years.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>Founders can apply without an incorporated company.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Applicant aged 22 or younger without a university degree. Show meaningful progress. Solo applicants are eligible.</dd>
+<dt>Limitations</dt><dd>Selected applicants must leave school to take the fellowship.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://thielfellowship.org/faq/">Official application route</a> <a href="https://thielfellowship.org/faq/">Official evidence 1</a></div>
+</article>
+<article class="card" id="emergent-ventures" data-id="emergent-ventures" data-record="{&quot;id&quot;:&quot;emergent-ventures&quot;,&quot;program_name&quot;:&quot;Emergent Ventures&quot;,&quot;organization&quot;:&quot;Mercatus Center&quot;,&quot;funding_type&quot;:&quot;fellowship_grant&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Grant or fellowship award is project-specific.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:&quot;Applications from individuals are accepted.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://mercatus.tfaforms.net/5099527&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.mercatus.org/emergent-ventures&quot;,&quot;https://mercatus.tfaforms.net/5099527&quot;],&quot;key_requirements&quot;:&quot;Aged 13 or older with an original, scalable idea for improving society.&quot;,&quot;limitations&quot;:&quot;AI-written applications are rejected. The program allows AI proofreading only.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Emergent Ventures</h3>
+<p class="support">Mercatus Center · Fellowship or grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Grant or fellowship award is project-specific.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>Applications from individuals are accepted.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Aged 13 or older with an original, scalable idea for improving society.</dd>
+<dt>Limitations</dt><dd>AI-written applications are rejected. The program allows AI proofreading only.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://mercatus.tfaforms.net/5099527">Official application route</a> <a href="https://www.mercatus.org/emergent-ventures">Official evidence 1</a> <a href="https://mercatus.tfaforms.net/5099527">Official evidence 2</a></div>
+</article>
+<article class="card" id="amber-startup" data-id="amber-startup" data-record="{&quot;id&quot;:&quot;amber-startup&quot;,&quot;program_name&quot;:&quot;Amber Start-Up Grant&quot;,&quot;organization&quot;:&quot;WomensNet&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:15000,&quot;funding_amount_max&quot;:15000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Monthly startup grant of USD 15,000.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;US&quot;,&quot;CA&quot;],&quot;incorporation_requirements&quot;:&quot;Business based in the US or Canada. Idea-stage applicants can apply.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://ambergrantsforwomen.com/get-an-amber-grant/apply-now/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://ambergrantsforwomen.com/get-an-amber-grant/apply-now/&quot;,&quot;https://ambergrantsforwomen.com/about-us/faq-online-grants-for-women/&quot;],&quot;key_requirements&quot;:&quot;Woman applicant aged 18 or older, at least 50% women-owned, with revenue below USD 10,000.&quot;,&quot;limitations&quot;:&quot;Standard USD 15 application fee. Monthly cutoff is the last day at 11:59:59 p.m. Eastern Time.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;US,CA&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Amber Start-Up Grant</h3>
+<p class="support">WomensNet · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Monthly startup grant of USD 15,000.</dd>
+<dt>Geography</dt><dd>United States, Canada</dd>
+<dt>Incorporation</dt><dd>Business based in the US or Canada. Idea-stage applicants can apply.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Woman applicant aged 18 or older, at least 50% women-owned, with revenue below USD 10,000.</dd>
+<dt>Limitations</dt><dd>Standard USD 15 application fee. Monthly cutoff is the last day at 11:59:59 p.m. Eastern Time.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://ambergrantsforwomen.com/get-an-amber-grant/apply-now/">Official application route</a> <a href="https://ambergrantsforwomen.com/get-an-amber-grant/apply-now/">Official evidence 1</a> <a href="https://ambergrantsforwomen.com/about-us/faq-online-grants-for-women/">Official evidence 2</a></div>
+</article>
+<article class="card" id="venturewell-pioneer" data-id="venturewell-pioneer" data-record="{&quot;id&quot;:&quot;venturewell-pioneer&quot;,&quot;program_name&quot;:&quot;VentureWell E-Team Pioneer — Spring 2027&quot;,&quot;organization&quot;:&quot;VentureWell&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:5000,&quot;funding_amount_max&quot;:5000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Non-dilutive grant for student-led commercialization exploration.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;US&quot;],&quot;incorporation_requirements&quot;:&quot;Apply through an eligible US institution.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;deep tech&quot;,&quot;biotech&quot;,&quot;climate&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:&quot;2027-01-25&quot;,&quot;application_url&quot;:&quot;https://venturewell.org/e-team-program/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://venturewell.org/e-team-program/&quot;,&quot;https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/&quot;],&quot;key_requirements&quot;:&quot;At least two students with institutional support and a science or technology invention aimed at a major problem.&quot;,&quot;limitations&quot;:&quot;Grant is administered through the institution. Check required workshop attendance.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;US&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>VentureWell E-Team Pioneer — Spring 2027</h3>
+<p class="support">VentureWell · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Non-dilutive grant for student-led commercialization exploration.</dd>
+<dt>Geography</dt><dd>United States</dd>
+<dt>Incorporation</dt><dd>Apply through an eligible US institution.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP · Technology, Deep tech, Biotech, Climate</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>2027-01-25</dd>
+<dt>Requirements</dt><dd>At least two students with institutional support and a science or technology invention aimed at a major problem.</dd>
+<dt>Limitations</dt><dd>Grant is administered through the institution. Check required workshop attendance.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://venturewell.org/e-team-program/">Official application route</a> <a href="https://venturewell.org/e-team-program/">Official evidence 1</a> <a href="https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/">Official evidence 2</a></div>
+</article>
+<article class="card" id="venturewell-propel" data-id="venturewell-propel" data-record="{&quot;id&quot;:&quot;venturewell-propel&quot;,&quot;program_name&quot;:&quot;VentureWell E-Team Propel — Spring 2027&quot;,&quot;organization&quot;:&quot;VentureWell&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:20000,&quot;funding_amount_max&quot;:20000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;USD 20,000 in additional non-dilutive funding for eligible Pioneer graduates.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;US&quot;],&quot;incorporation_requirements&quot;:&quot;Apply through an eligible US institution.&quot;,&quot;eligible_stages&quot;:[&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;deep tech&quot;,&quot;biotech&quot;,&quot;climate&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:&quot;2027-01-25&quot;,&quot;application_url&quot;:&quot;https://venturewell.org/e-team-program/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://venturewell.org/e-team-program/&quot;,&quot;https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/&quot;],&quot;key_requirements&quot;:&quot;Successfully complete Pioneer before applying for Propel.&quot;,&quot;limitations&quot;:&quot;Grant route is restricted to prior participants. Training is part of the award.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;US&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>VentureWell E-Team Propel — Spring 2027</h3>
+<p class="support">VentureWell · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>USD 20,000 in additional non-dilutive funding for eligible Pioneer graduates.</dd>
+<dt>Geography</dt><dd>United States</dd>
+<dt>Incorporation</dt><dd>Apply through an eligible US institution.</dd>
+<dt>Stages and industries</dt><dd>Prototype, MVP, Early · Technology, Deep tech, Biotech, Climate</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>2027-01-25</dd>
+<dt>Requirements</dt><dd>Successfully complete Pioneer before applying for Propel.</dd>
+<dt>Limitations</dt><dd>Grant route is restricted to prior participants. Training is part of the award.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://venturewell.org/e-team-program/">Official application route</a> <a href="https://venturewell.org/e-team-program/">Official evidence 1</a> <a href="https://venturewell.org/student-grants/e-team-program-frequently-asked-questions/">Official evidence 2</a></div>
+</article>
+<article class="card" id="rice-2027" data-id="rice-2027" data-record="{&quot;id&quot;:&quot;rice-2027&quot;,&quot;program_name&quot;:&quot;Rice Business Plan Competition 2027&quot;,&quot;organization&quot;:&quot;Rice Alliance&quot;,&quot;funding_type&quot;:&quot;competition&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Competitive prizes are award-specific and can include cash or investment.&quot;,&quot;equity_required&quot;:null,&quot;equity_terms&quot;:&quot;Some prize structures involve investment. Review the current award terms.&quot;,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:&quot;Graduate-student startup from an eligible university program. Check the rules for entity and ownership terms.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:&quot;2027-01-29&quot;,&quot;application_url&quot;:&quot;https://rbpc.poetic.io/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://rbpc.rice.edu/compete&quot;,&quot;https://rbpc.rice.edu/compete/important-dates&quot;,&quot;https://rbpc.rice.edu/eligibility&quot;],&quot;key_requirements&quot;:&quot;Graduate-student-led startup that meets the competition’s team, funding and revenue rules.&quot;,&quot;limitations&quot;:&quot;Deadline 11:59 p.m. CST. In-person competition in Houston for invited teams.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>Rice Business Plan Competition 2027</h3>
+<p class="support">Rice Alliance · Competition prize</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Competitive prizes are award-specific and can include cash or investment.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>Graduate-student startup from an eligible university program. Check the rules for entity and ownership terms.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early · All</dd>
+<dt>Equity</dt><dd>Some prize structures involve investment. Review the current award terms.</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>2027-01-29</dd>
+<dt>Requirements</dt><dd>Graduate-student-led startup that meets the competition’s team, funding and revenue rules.</dd>
+<dt>Limitations</dt><dd>Deadline 11:59 p.m. CST. In-person competition in Houston for invited teams.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://rbpc.poetic.io/">Official application route</a> <a href="https://rbpc.rice.edu/compete">Official evidence 1</a> <a href="https://rbpc.rice.edu/compete/important-dates">Official evidence 2</a> <a href="https://rbpc.rice.edu/eligibility">Official evidence 3</a></div>
+</article>
+<article class="card" id="sba-microloan" data-id="sba-microloan" data-record="{&quot;id&quot;:&quot;sba-microloan&quot;,&quot;program_name&quot;:&quot;SBA Microloan Program&quot;,&quot;organization&quot;:&quot;US Small Business Administration&quot;,&quot;funding_type&quot;:&quot;loan&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:50000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;Loans up to USD 50,000 through SBA-approved intermediaries.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;US&quot;],&quot;incorporation_requirements&quot;:&quot;US small businesses and certain nonprofit childcare centers.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;rolling&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.sba.gov/loans/microloans/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.sba.gov/loans/microloans/&quot;],&quot;key_requirements&quot;:&quot;Apply to a local intermediary. Check credit, collateral and personal-guarantee requirements.&quot;,&quot;limitations&quot;:&quot;Local lenders set terms and intake. Funds cannot pay existing debt or buy real estate.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;US&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>SBA Microloan Program</h3>
+<p class="support">US Small Business Administration · Repayable loan</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Loans up to USD 50,000 through SBA-approved intermediaries.</dd>
+<dt>Geography</dt><dd>United States</dd>
+<dt>Incorporation</dt><dd>US small businesses and certain nonprofit childcare centers.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early, Growth · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Rolling applications</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Apply to a local intermediary. Check credit, collateral and personal-guarantee requirements.</dd>
+<dt>Limitations</dt><dd>Local lenders set terms and intake. Funds cannot pay existing debt or buy real estate.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.sba.gov/loans/microloans/">Official application route</a> <a href="https://www.sba.gov/loans/microloans/">Official evidence 1</a></div>
+</article>
+<article class="card" id="uk-start-up-loan" data-id="uk-start-up-loan" data-record="{&quot;id&quot;:&quot;uk-start-up-loan&quot;,&quot;program_name&quot;:&quot;UK Start Up Loans&quot;,&quot;organization&quot;:&quot;British Business Bank&quot;,&quot;funding_type&quot;:&quot;loan&quot;,&quot;funding_amount_min&quot;:500,&quot;funding_amount_max&quot;:25000,&quot;currency&quot;:&quot;GBP&quot;,&quot;funding_terms&quot;:&quot;Personal business loan at 7.5% fixed interest, repayable over one to five years.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;GB&quot;],&quot;incorporation_requirements&quot;:&quot;UK-based business and UK-resident applicant with right to remain and be self-employed.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;open&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.startuploans.co.uk/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.gov.uk/business-finance-support/start-up-loans&quot;,&quot;https://www.startuploans.co.uk/&quot;],&quot;key_requirements&quot;:&quot;Applicant aged 18 or older, starting a business or trading for less than five years, unable to obtain suitable finance elsewhere.&quot;,&quot;limitations&quot;:&quot;Personal repayment obligation. Check affordability and excluded uses.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;verified&quot;,&quot;geography_note&quot;:&quot;GB&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>UK Start Up Loans</h3>
+<p class="support">British Business Bank · Repayable loan</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Personal business loan at 7.5% fixed interest, repayable over one to five years.</dd>
+<dt>Geography</dt><dd>United Kingdom</dd>
+<dt>Incorporation</dt><dd>UK-based business and UK-resident applicant with right to remain and be self-employed.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP, Early · All</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Open</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Applicant aged 18 or older, starting a business or trading for less than five years, unable to obtain suitable finance elsewhere.</dd>
+<dt>Limitations</dt><dd>Personal repayment obligation. Check affordability and excluded uses.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.startuploans.co.uk/">Official application route</a> <a href="https://www.gov.uk/business-finance-support/start-up-loans">Official evidence 1</a> <a href="https://www.startuploans.co.uk/">Official evidence 2</a></div>
+</article></div></section>
+<section data-directory><h3>Closed or partially verified opportunities</h3><div class="cards"><article class="card" id="techstars-nyc" data-id="techstars-nyc" data-record="{&quot;id&quot;:&quot;techstars-nyc&quot;,&quot;program_name&quot;:&quot;Techstars New York City — Spring 2027&quot;,&quot;organization&quot;:&quot;Techstars&quot;,&quot;funding_type&quot;:&quot;accelerator_investment&quot;,&quot;funding_amount_min&quot;:220000,&quot;funding_amount_max&quot;:220000,&quot;currency&quot;:&quot;USD&quot;,&quot;funding_terms&quot;:&quot;USD 220,000 total investment.&quot;,&quot;equity_required&quot;:true,&quot;equity_terms&quot;:&quot;5% common equity plus dilution from an uncapped USD 200,000 MFN SAFE.&quot;,&quot;eligible_countries&quot;:[&quot;worldwide&quot;],&quot;incorporation_requirements&quot;:null,&quot;eligible_stages&quot;:[&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;closed&quot;,&quot;application_deadline&quot;:&quot;2026-11-18&quot;,&quot;application_url&quot;:&quot;https://www.techstars.com/accelerators/nyc&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.techstars.com/accelerators/nyc&quot;],&quot;key_requirements&quot;:&quot;Founders can apply from anywhere. Selected founders must commit full-time.&quot;,&quot;limitations&quot;:&quot;Listed cohort deadline passed. The March 2027 date is the program start.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;partial&quot;,&quot;geography_note&quot;:&quot;Worldwide&quot;}">
+<p class="badge">Currently unavailable</p>
+<h3>Techstars New York City — Spring 2027</h3>
+<p class="support">Techstars · Accelerator investment</p>
+<p data-reason>This intake is outside its application window.</p>
+<dl>
+<dt>Funding</dt><dd>USD 220,000 total investment.</dd>
+<dt>Geography</dt><dd>Worldwide</dd>
+<dt>Incorporation</dt><dd>Verify with provider</dd>
+<dt>Stages and industries</dt><dd>MVP, Early, Growth · All</dd>
+<dt>Equity</dt><dd>5% common equity plus dilution from an uncapped USD 200,000 MFN SAFE.</dd>
+<dt>Application status</dt><dd data-status>Closed</dd>
+<dt>Deadline</dt><dd>2026-11-18</dd>
+<dt>Requirements</dt><dd>Founders can apply from anywhere. Selected founders must commit full-time.</dd>
+<dt>Limitations</dt><dd>Listed cohort deadline passed. The March 2027 date is the program start.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.techstars.com/accelerators/nyc">Official application route</a> <a href="https://www.techstars.com/accelerators/nyc">Official evidence 1</a></div>
+</article>
+<article class="card" id="anthropic-startups" data-id="anthropic-startups" data-record="{&quot;id&quot;:&quot;anthropic-startups&quot;,&quot;program_name&quot;:&quot;Claude Startups&quot;,&quot;organization&quot;:&quot;Anthropic&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;The direct cohort offers usage credits and product benefits.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:null,&quot;eligible_stages&quot;:null,&quot;eligible_industries&quot;:[&quot;ai&quot;,&quot;software&quot;],&quot;application_status&quot;:&quot;closed&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://claude.com/programs/startups&quot;,&quot;official_evidence_urls&quot;:[&quot;https://claude.com/programs/startups&quot;],&quot;key_requirements&quot;:&quot;See official cohort rules when the next intake opens.&quot;,&quot;limitations&quot;:&quot;Current direct cohort is full. Investor-network credits are a separate route.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;partial&quot;,&quot;geography_note&quot;:null}">
+<p class="badge">Currently unavailable</p>
+<h3>Claude Startups</h3>
+<p class="support">Anthropic · Service credits</p>
+<p data-reason>This intake is outside its application window.</p>
+<dl>
+<dt>Funding</dt><dd>The direct cohort offers usage credits and product benefits.</dd>
+<dt>Geography</dt><dd>Verify with provider</dd>
+<dt>Incorporation</dt><dd>Verify with provider</dd>
+<dt>Stages and industries</dt><dd>Check official criteria · AI, Software</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Closed</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>See official cohort rules when the next intake opens.</dd>
+<dt>Limitations</dt><dd>Current direct cohort is full. Investor-network credits are a separate route.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://claude.com/programs/startups">Official application route</a> <a href="https://claude.com/programs/startups">Official evidence 1</a></div>
+</article>
+<article class="card" id="digitalocean-startups" data-id="digitalocean-startups" data-record="{&quot;id&quot;:&quot;digitalocean-startups&quot;,&quot;program_name&quot;:&quot;DigitalOcean Startups&quot;,&quot;organization&quot;:&quot;DigitalOcean&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Service credits vary by partner and award.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:null,&quot;eligible_stages&quot;:[&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;software&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;closed&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.digitalocean.com/startups&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.digitalocean.com/startups&quot;],&quot;key_requirements&quot;:&quot;Targets product startups and prioritizes AI-native businesses. Prior credits and funding limits apply.&quot;,&quot;limitations&quot;:&quot;Intake is paused. Existing awards remain active. Core credits exclude some usage.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;partial&quot;,&quot;geography_note&quot;:null}">
+<p class="badge">Currently unavailable</p>
+<h3>DigitalOcean Startups</h3>
+<p class="support">DigitalOcean · Service credits</p>
+<p data-reason>This intake is outside its application window.</p>
+<dl>
+<dt>Funding</dt><dd>Service credits vary by partner and award.</dd>
+<dt>Geography</dt><dd>Verify with provider</dd>
+<dt>Incorporation</dt><dd>Verify with provider</dd>
+<dt>Stages and industries</dt><dd>Early, Growth · Technology, Software, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Closed</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Targets product startups and prioritizes AI-native businesses. Prior credits and funding limits apply.</dd>
+<dt>Limitations</dt><dd>Intake is paused. Existing awards remain active. Core credits exclude some usage.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.digitalocean.com/startups">Official application route</a> <a href="https://www.digitalocean.com/startups">Official evidence 1</a></div>
+</article>
+<article class="card" id="nvidia-inception" data-id="nvidia-inception" data-record="{&quot;id&quot;:&quot;nvidia-inception&quot;,&quot;program_name&quot;:&quot;NVIDIA Inception&quot;,&quot;organization&quot;:&quot;NVIDIA&quot;,&quot;funding_type&quot;:&quot;service_credits&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Membership can give access to partner offers. Credit value is not a guaranteed award.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:null,&quot;incorporation_requirements&quot;:&quot;Check NVIDIA&#39;s current company requirements.&quot;,&quot;eligible_stages&quot;:[&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;,&quot;growth&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;ai&quot;],&quot;application_status&quot;:&quot;status_unknown&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://www.nvidia.com/en-us/startups/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://www.nvidia.com/en-us/startups/&quot;],&quot;key_requirements&quot;:&quot;Technology startup membership application, subject to NVIDIA criteria.&quot;,&quot;limitations&quot;:&quot;Official page showed a maintenance message alongside an application link.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;partial&quot;,&quot;geography_note&quot;:null}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>NVIDIA Inception</h3>
+<p class="support">NVIDIA · Service credits</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Membership can give access to partner offers. Credit value is not a guaranteed award.</dd>
+<dt>Geography</dt><dd>Verify with provider</dd>
+<dt>Incorporation</dt><dd>Check NVIDIA&#39;s current company requirements.</dd>
+<dt>Stages and industries</dt><dd>Prototype, MVP, Early, Growth · Technology, AI</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Status unknown</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Technology startup membership application, subject to NVIDIA criteria.</dd>
+<dt>Limitations</dt><dd>Official page showed a maintenance message alongside an application link.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://www.nvidia.com/en-us/startups/">Official application route</a> <a href="https://www.nvidia.com/en-us/startups/">Official evidence 1</a></div>
+</article>
+<article class="card" id="nsf-seed-fund" data-id="nsf-seed-fund" data-record="{&quot;id&quot;:&quot;nsf-seed-fund&quot;,&quot;program_name&quot;:&quot;America’s Seed Fund SBIR/STTR&quot;,&quot;organization&quot;:&quot;US National Science Foundation&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Phase-specific R&amp;D grant under an active solicitation.&quot;,&quot;equity_required&quot;:false,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;US&quot;],&quot;incorporation_requirements&quot;:&quot;Check US small-business ownership and location requirements in the applicable solicitation.&quot;,&quot;eligible_stages&quot;:[&quot;prototype&quot;,&quot;mvp&quot;,&quot;early&quot;],&quot;eligible_industries&quot;:[&quot;technology&quot;,&quot;deep tech&quot;],&quot;application_status&quot;:&quot;status_unknown&quot;,&quot;application_deadline&quot;:null,&quot;application_url&quot;:&quot;https://seedfund.nsf.gov/solicitations/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://seedfund.nsf.gov/solicitations/&quot;],&quot;key_requirements&quot;:&quot;Verify current solicitation and pitch routing before preparing a proposal.&quot;,&quot;limitations&quot;:&quot;Current intake was not established from the reviewed solicitation index.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;partial&quot;,&quot;geography_note&quot;:&quot;US&quot;}">
+<p class="badge">Additional eligibility verification required</p>
+<h3>America’s Seed Fund SBIR/STTR</h3>
+<p class="support">US National Science Foundation · Cash grant</p>
+<p data-reason>Check missing founder details, regional rules or intake on the official page.</p>
+<dl>
+<dt>Funding</dt><dd>Phase-specific R&amp;D grant under an active solicitation.</dd>
+<dt>Geography</dt><dd>United States</dd>
+<dt>Incorporation</dt><dd>Check US small-business ownership and location requirements in the applicable solicitation.</dd>
+<dt>Stages and industries</dt><dd>Prototype, MVP, Early · Technology, Deep tech</dd>
+<dt>Equity</dt><dd>No equity required by this program</dd>
+<dt>Application status</dt><dd data-status>Status unknown</dd>
+<dt>Deadline</dt><dd>See official schedule</dd>
+<dt>Requirements</dt><dd>Verify current solicitation and pitch routing before preparing a proposal.</dd>
+<dt>Limitations</dt><dd>Current intake was not established from the reviewed solicitation index.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://seedfund.nsf.gov/solicitations/">Official application route</a> <a href="https://seedfund.nsf.gov/solicitations/">Official evidence 1</a></div>
+</article>
+<article class="card" id="mit-sandbox" data-id="mit-sandbox" data-record="{&quot;id&quot;:&quot;mit-sandbox&quot;,&quot;program_name&quot;:&quot;MIT Sandbox — Fall 2026&quot;,&quot;organization&quot;:&quot;Massachusetts Institute of Technology&quot;,&quot;funding_type&quot;:&quot;grant&quot;,&quot;funding_amount_min&quot;:null,&quot;funding_amount_max&quot;:null,&quot;currency&quot;:null,&quot;funding_terms&quot;:&quot;Student seed funding subject to budget approval and program rules.&quot;,&quot;equity_required&quot;:null,&quot;equity_terms&quot;:null,&quot;eligible_countries&quot;:[&quot;US&quot;],&quot;incorporation_requirements&quot;:&quot;MIT student program with student-led eligibility.&quot;,&quot;eligible_stages&quot;:[&quot;idea&quot;,&quot;prototype&quot;,&quot;mvp&quot;],&quot;eligible_industries&quot;:[&quot;all&quot;],&quot;application_status&quot;:&quot;closed&quot;,&quot;application_deadline&quot;:&quot;2026-09-14&quot;,&quot;application_url&quot;:&quot;https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/&quot;,&quot;official_evidence_urls&quot;:[&quot;https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/&quot;,&quot;https://sandbox.mit.edu/programoverview&quot;],&quot;key_requirements&quot;:&quot;MIT student-founder eligibility and cohort application.&quot;,&quot;limitations&quot;:&quot;Fall 2026 intake is closed. Later intake is tracked separately.&quot;,&quot;last_verified&quot;:&quot;2026-12-05&quot;,&quot;verification_status&quot;:&quot;partial&quot;,&quot;geography_note&quot;:&quot;US&quot;}">
+<p class="badge">Currently unavailable</p>
+<h3>MIT Sandbox — Fall 2026</h3>
+<p class="support">Massachusetts Institute of Technology · Cash grant</p>
+<p data-reason>This intake is outside its application window.</p>
+<dl>
+<dt>Funding</dt><dd>Student seed funding subject to budget approval and program rules.</dd>
+<dt>Geography</dt><dd>United States</dd>
+<dt>Incorporation</dt><dd>MIT student program with student-led eligibility.</dd>
+<dt>Stages and industries</dt><dd>Idea, Prototype, MVP · All</dd>
+<dt>Equity</dt><dd>Verify award terms</dd>
+<dt>Application status</dt><dd data-status>Closed</dd>
+<dt>Deadline</dt><dd>2026-09-14</dd>
+<dt>Requirements</dt><dd>MIT student-founder eligibility and cohort application.</dd>
+<dt>Limitations</dt><dd>Fall 2026 intake is closed. Later intake is tracked separately.</dd>
+</dl>
+<p class="support">Evidence reviewed <time datetime="2026-12-05">2026-12-05</time></p>
+<div class="links"><a href="https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/">Official application route</a> <a href="https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/">Official evidence 1</a> <a href="https://sandbox.mit.edu/programoverview">Official evidence 2</a></div>
+</article></div></section>
+</section>
+</main>
+<footer class="wrap"><a href="https://github.com/mr-arbab/global-startup-funding/blob/main/methodology.md">Verification methodology</a> <a href="https://github.com/mr-arbab/global-startup-funding/issues/new">Suggest a correction</a> <a href="https://joinphynixclub.com/explore/p/4a4daaae-6075-4c71-917d-4925db4ea697">Startup launch and distribution guide</a></footer>
+</body>
+</html>
