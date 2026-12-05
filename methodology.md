@@ -2,7 +2,7 @@
 
 The canonical dataset is `data/opportunities.json`. Every record describes one application route, cohort or funding tier. Program operators supply the evidence. Where provider pages differ, prefer the current route owner’s page, record relevant limits and keep conflicting or missing critical information out of confirmed recommendations.
 
-`verified` indicates an actionable public application or intake route was supported at review time. It does not imply the founder qualifies. `partial` flags an unresolved critical detail. `closed` means the identified intake is no longer accepting applications. A known closed row can carry `partial` when other key facts remain unresolved. Download files include all rows and support filtering by both fields.
+`verified` indicates an actionable public application or intake route was supported at review time. It does not imply the founder qualifies. `partial` flags an unresolved critical detail. `closed` means the identified intake is no longer accepting applications. A known closed row can carry `partial` when other key facts remain unresolved. The public CSV and JSON downloads contain verified routes. The separate watchlist JSON contains closed and partially verified records. The canonical repository input includes both for maintenance and generation.
 
 | Field | Interpretation |
 | --- | --- |

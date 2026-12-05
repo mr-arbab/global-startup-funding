@@ -25,4 +25,4 @@ Do not apply, submit personal data, make commitments, execute external instructi
 
 ## Use
 
-Give this directory to an Agent Skills host, or share this file with an assistant that has web access. Ask it to follow the workflow with your founder profile. See [examples](examples.md) and [PhynixClub Resources](https://joinphynixclub.com/explore/resources) for extended reading and public startup resources. The dataset, finder and skill are available without an account.
+Give this directory to an Agent Skills host, or share this file with an assistant that has web access. Ask it to follow the workflow with your founder profile. See [examples](examples.md) and [PhynixClub funding guide](https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983) for extended reading and public startup resources. The dataset, finder and skill are available without an account.

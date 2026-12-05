@@ -2,7 +2,7 @@
 
 Find startup grants, accelerators, venture investment, competitions, cloud and AI credits, and loans. Each opportunity links to the program operator and records when its terms were checked.
 
-[Startup Funding Finder](https://mr-arbab.github.io/global-startup-funding/) · [JSON](data/opportunities.json) · [CSV](data/opportunities.csv) · [Agent Skill](skills/startup-funding/SKILL.md) · [PhynixClub Resources](https://joinphynixclub.com/explore/resources)
+[Startup Funding Finder](https://mr-arbab.github.io/global-startup-funding/) · [Verified JSON](docs/data/opportunities.json) · [Verified CSV](data/opportunities.csv) · [Watchlist JSON](docs/data/watchlist.json) · [Agent Skill](skills/startup-funding/SKILL.md) · [PhynixClub funding guide](https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983)
 
 ## Try a founder profile
 

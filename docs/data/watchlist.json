@@ -1,0 +1,208 @@
+[
+  {
+    "id": "techstars-nyc",
+    "program_name": "Techstars New York City — Spring 2027",
+    "organization": "Techstars",
+    "funding_type": "accelerator_investment",
+    "funding_amount_min": 220000,
+    "funding_amount_max": 220000,
+    "currency": "USD",
+    "funding_terms": "USD 220,000 total investment.",
+    "equity_required": true,
+    "equity_terms": "5% common equity plus dilution from an uncapped USD 200,000 MFN SAFE.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": null,
+    "eligible_stages": [
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "closed",
+    "application_deadline": "2026-11-18",
+    "application_url": "https://www.techstars.com/accelerators/nyc",
+    "official_evidence_urls": [
+      "https://www.techstars.com/accelerators/nyc"
+    ],
+    "key_requirements": "Founders can apply from anywhere. Selected founders must commit full-time.",
+    "limitations": "Listed cohort deadline passed. The March 2027 date is the program start.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": "Worldwide"
+  },
+  {
+    "id": "anthropic-startups",
+    "program_name": "Claude Startups",
+    "organization": "Anthropic",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "The direct cohort offers usage credits and product benefits.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": null,
+    "eligible_stages": null,
+    "eligible_industries": [
+      "ai",
+      "software"
+    ],
+    "application_status": "closed",
+    "application_deadline": null,
+    "application_url": "https://claude.com/programs/startups",
+    "official_evidence_urls": [
+      "https://claude.com/programs/startups"
+    ],
+    "key_requirements": "See official cohort rules when the next intake opens.",
+    "limitations": "Current direct cohort is full. Investor-network credits are a separate route.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": null
+  },
+  {
+    "id": "digitalocean-startups",
+    "program_name": "DigitalOcean Startups",
+    "organization": "DigitalOcean",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Service credits vary by partner and award.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": null,
+    "eligible_stages": [
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "software",
+      "ai"
+    ],
+    "application_status": "closed",
+    "application_deadline": null,
+    "application_url": "https://www.digitalocean.com/startups",
+    "official_evidence_urls": [
+      "https://www.digitalocean.com/startups"
+    ],
+    "key_requirements": "Targets product startups and prioritizes AI-native businesses. Prior credits and funding limits apply.",
+    "limitations": "Intake is paused. Existing awards remain active. Core credits exclude some usage.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": null
+  },
+  {
+    "id": "nvidia-inception",
+    "program_name": "NVIDIA Inception",
+    "organization": "NVIDIA",
+    "funding_type": "service_credits",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Membership can give access to partner offers. Credit value is not a guaranteed award.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": null,
+    "incorporation_requirements": "Check NVIDIA's current company requirements.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "technology",
+      "ai"
+    ],
+    "application_status": "status_unknown",
+    "application_deadline": null,
+    "application_url": "https://www.nvidia.com/en-us/startups/",
+    "official_evidence_urls": [
+      "https://www.nvidia.com/en-us/startups/"
+    ],
+    "key_requirements": "Technology startup membership application, subject to NVIDIA criteria.",
+    "limitations": "Official page showed a maintenance message alongside an application link.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": null
+  },
+  {
+    "id": "nsf-seed-fund",
+    "program_name": "America’s Seed Fund SBIR/STTR",
+    "organization": "US National Science Foundation",
+    "funding_type": "grant",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Phase-specific R&D grant under an active solicitation.",
+    "equity_required": false,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "Check US small-business ownership and location requirements in the applicable solicitation.",
+    "eligible_stages": [
+      "prototype",
+      "mvp",
+      "early"
+    ],
+    "eligible_industries": [
+      "technology",
+      "deep tech"
+    ],
+    "application_status": "status_unknown",
+    "application_deadline": null,
+    "application_url": "https://seedfund.nsf.gov/solicitations/",
+    "official_evidence_urls": [
+      "https://seedfund.nsf.gov/solicitations/"
+    ],
+    "key_requirements": "Verify current solicitation and pitch routing before preparing a proposal.",
+    "limitations": "Current intake was not established from the reviewed solicitation index.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": "US"
+  },
+  {
+    "id": "mit-sandbox",
+    "program_name": "MIT Sandbox — Fall 2026",
+    "organization": "Massachusetts Institute of Technology",
+    "funding_type": "grant",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Student seed funding subject to budget approval and program rules.",
+    "equity_required": null,
+    "equity_terms": null,
+    "eligible_countries": [
+      "US"
+    ],
+    "incorporation_requirements": "MIT student program with student-led eligibility.",
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "closed",
+    "application_deadline": "2026-09-14",
+    "application_url": "https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/",
+    "official_evidence_urls": [
+      "https://mit-sandbox.smapply.io/prog/mit_sandbox_innovation_fund_program/",
+      "https://sandbox.mit.edu/programoverview"
+    ],
+    "key_requirements": "MIT student-founder eligibility and cohort application.",
+    "limitations": "Fall 2026 intake is closed. Later intake is tracked separately.",
+    "last_verified": "2026-12-05",
+    "verification_status": "partial",
+    "geography_note": "US"
+  }
+]

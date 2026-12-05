@@ -8,7 +8,7 @@ export const read = file => readFile(new URL(file, root), 'utf8')
 export const pages = 'https://mr-arbab.github.io/global-startup-funding/'
 export const github = 'https://github.com/mr-arbab/global-startup-funding'
 export const launchGuide = 'https://joinphynixclub.com/explore/p/4a4daaae-6075-4c71-917d-4925db4ea697'
-const resource = 'https://joinphynixclub.com/explore/resources'
+const resource = 'https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983'
 const labels = { mvp: 'MVP', ai: 'AI', 'non-dilutive cash': 'Non-dilutive cash grants only', none: 'No equity required', required: 'Equity required' }
 const label = value => labels[value] ?? value[0].toUpperCase() + value.slice(1)
 export const columns = 'id program_name organization funding_type funding_amount_min funding_amount_max currency funding_terms equity_required equity_terms eligible_countries incorporation_requirements eligible_stages eligible_industries application_status application_deadline application_url official_evidence_urls key_requirements limitations last_verified verification_status geography_note'.split(' ')
@@ -77,7 +77,7 @@ export function makeHtml(rows) {
 </head>
 <body>
 <a class="skip" href="#results">Skip to results</a>
-<header><div class="wrap bar"><a href="./">Startup Funding Finder</a><nav aria-label="Project links">${href(github, 'GitHub')} ${href(github + '/tree/main/skills/startup-funding', 'Agent Skill')} ${href(resource, 'PhynixClub Resources')}</nav></div></header>
+<header><div class="wrap bar"><a href="./">Startup Funding Finder</a><nav aria-label="Project links">${href(github, 'GitHub')} ${href(github + '/tree/main/skills/startup-funding', 'Agent Skill')} ${href(resource, 'PhynixClub funding guide')}</nav></div></header>
 <main class="wrap">
 <section class="intro">
 <h1>Which startup funding opportunities may I qualify for?</h1>
@@ -95,12 +95,12 @@ ${select('status', 'Application status', Object.entries(statusLabels))}
 </form>
 <section id="results" tabindex="-1" aria-labelledby="results-title">
 <div class="results-heading"><h2 id="results-title">Startup funding directory</h2>
-<div class="downloads"><a href="data/opportunities.csv" download>Download CSV</a><a href="data/opportunities.json" download>Download JSON</a></div></div>
+<div class="downloads"><a href="data/opportunities.csv" download>Download verified CSV</a><a href="data/opportunities.json" download>Download verified JSON</a></div></div>
 <p>Evidence snapshot <time datetime="${esc(checked)}">${esc(checked)}</time>. Credit awards cover eligible services. Loans require repayment. A potential match still requires the program’s own eligibility checks.</p>
 <p id="status" role="status">${rows.length} opportunities shown</p>
 <noscript><p>Browse the complete directory below. JavaScript enables filters.</p></noscript>
 <section data-directory><h3>Verified application routes</h3><div class="cards">${confirmed.map(card).join('\n')}</div></section>
-<section data-directory><h3>Closed or partially verified opportunities</h3><div class="cards">${others.map(card).join('\n')}</div></section>
+<section data-directory><h3>Closed or partially verified opportunities</h3><p><a href="data/watchlist.json" download>Download watchlist JSON</a></p><div class="cards">${others.map(card).join('\n')}</div></section>
 </section>
 </main>
 <footer class="wrap">${href(github + '/blob/main/methodology.md', 'Verification methodology')} ${href(github + '/issues/new', 'Suggest a correction')} ${href(launchGuide, 'Startup launch and distribution guide')}</footer>
@@ -112,9 +112,14 @@ ${select('status', 'Application status', Object.entries(statusLabels))}
 async function build() {
   const json = await read('data/opportunities.json')
   const rows = JSON.parse(json)
-  const csv = [columns.join(','), ...rows.map(row => columns.map(key => csvCell(row[key])).join(','))].join('\n') + '\n'
+  const primary = rows.filter(row => row.verification_status === 'verified')
+  const watchlist = rows.filter(row => row.verification_status !== 'verified')
+  const formatJson = records => JSON.stringify(records, null, 2) + '\n'
+  const formatCsv = records => [columns.join(','), ...records.map(row => columns.map(key => csvCell(row[key])).join(','))].join('\n') + '\n'
+  const csv = formatCsv(primary)
   const files = [['data/opportunities.csv', csv], ['docs/data/opportunities.csv', csv],
-    ['docs/data/opportunities.json', json], ['docs/index.html', makeHtml(rows)],
+    ['docs/data/opportunities.json', formatJson(primary)], ['docs/data/watchlist.json', formatJson(watchlist)],
+    ['docs/index.html', makeHtml(rows)],
     ['publication.md', '# ' + resourceTitle + '\n\n' + publication(rows, { pages, github, launchGuide })]]
   for (const [file, contents] of files) {
     if (process.argv.includes('--check')) {

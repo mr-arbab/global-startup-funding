@@ -14,7 +14,7 @@ Search volume and keyword difficulty are **unknown** for all intents. Search res
 
 ## Google, Bing and AI discovery
 
-Inspect the [Finder](https://mr-arbab.github.io/global-startup-funding/) and the published Resource permalink in Google Search Console where verified property access exists. Use Bing Webmaster Tools URL Inspection where access exists. Inspect the base Finder URL as canonical and check raw HTML and links independently of JavaScript. Check PhynixClub’s existing robots, sitemap and RSS endpoints for the actual Resource permalink after release.
+Inspect the [Finder](https://mr-arbab.github.io/global-startup-funding/) and the [public PhynixClub Resource](https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983) in Google Search Console where verified property access exists. Use Bing Webmaster Tools URL Inspection where access exists. Inspect the base Finder URL as canonical and check raw HTML and links independently of JavaScript. Check PhynixClub’s existing robots, sitemap and RSS endpoints for the actual Resource permalink after release.
 
 Unbranded AI citation checks:
 
@@ -31,19 +31,19 @@ Record tool, query, date, linked citations and whether they actually support the
 
 ## Launch drafts
 
-Use the published PhynixClub Resource URL in place of `RESOURCE_URL` before sharing. These drafts are for manual review and distribution.
+These drafts are for manual review and distribution. The entrepreneur drafts link directly to the public PhynixClub guide.
 
 **Facebook entrepreneur communities**
 
-If you’re deciding where to apply for startup funding, I put together a free guide that separates cash grants, equity investment, loans and cloud credits. It includes a finder and links to the official eligibility rules. If you’ve applied to one of these programs, I’d like to hear what the application page missed. RESOURCE_URL
+If you’re deciding where to apply for startup funding, I put together a free guide that separates cash grants, equity investment, loans and cloud credits. It includes a finder and links to the official eligibility rules. If you’ve applied to one of these programs, I’d like to hear what the application page missed. https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983
 
 **LinkedIn**
 
-A headline funding amount rarely tells you who can apply. PhynixClub’s startup funding guide compares geography, stage, equity, deadlines and application status using official program evidence. The open finder and dataset are linked in the guide. RESOURCE_URL
+A headline funding amount rarely tells you who can apply. PhynixClub’s startup funding guide compares geography, stage, equity, deadlines and application status using official program evidence. The open finder and dataset are linked in the guide. https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983
 
 **X**
 
-Looking for startup grants, accelerator funding or cloud credits? Filter by country, stage and equity preference. Every listing links to official evidence and shows when we checked it. RESOURCE_URL
+Looking for startup grants, accelerator funding or cloud credits? Filter by country, stage and equity preference. Every listing links to official evidence and shows when we checked it. https://joinphynixclub.com/explore/p/9f381c80-b83d-4215-8169-9745cfa68983
 
 **Developer communities**
 

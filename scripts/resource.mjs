@@ -2,22 +2,18 @@ import { fundingLabels } from '../docs/app.js'
 
 export const resourceTitle = 'Startup Funding Opportunities: Find Grants, Accelerators and Non-Dilutive Funding'
 export function publication(rows, { pages, github, launchGuide }) {
-  const links = {
-    'pakistan-startup-fund': 'Up to 30% of investment round, USD 50,000–1 million | Rolling. Pakistan entity and qualifying private round.',
-    'eic-accelerator-grant': 'Below EUR 2.5 million | Short proposals accepted on a rolling basis. Deep innovation and eligible European establishment or relocation.',
-    'nlnet-restack': 'Project grant | January 3, 2027 at noon CET. Open-source internet infrastructure with a strong European dimension.',
-    'venturewell-pioneer': 'USD 5,000 grant | January 25, 2027. Student-led technology teams at eligible US institutions.',
-    'ef-london-spring-2027': 'USD 125,000 with a conditional second USD 125,000 | January 10, 2027. Full-time London program. Individuals can apply.',
-    'yc-winter-2027': 'USD 500,000 across two SAFEs | Late applications accepted at review. In-person San Francisco batch.',
-    'rice-2027': 'Award-specific cash or investment | January 29, 2027 at 11:59 p.m. CST. Eligible graduate-student teams.',
-    'thiel-fellowship': 'USD 250,000 over two years | Rolling. Aged 22 or younger without a university degree.',
-    'aws-activate-founders': 'USD 1,000 in cloud credits to start, up to USD 5,000 for selected startups | Open. Self-funded and pre-Series B.',
-    'uk-start-up-loan': 'GBP 500–25,000 personal business loan | Open. UK resident starting a business or trading for less than five years.',
-  }
-  const table = Object.entries(links).map(([id, summary]) => {
+  const featured = [
+    'pakistan-startup-fund', 'eic-accelerator-grant', 'nlnet-restack', 'venturewell-pioneer',
+    'ef-london-spring-2027', 'yc-winter-2027', 'rice-2027', 'thiel-fellowship',
+    'aws-activate-founders', 'uk-start-up-loan',
+  ]
+  const intake = { open: 'Open at review', rolling: 'Rolling applications' }
+  const cell = value => String(value).replaceAll('|', '\\|')
+  const table = featured.map(id => {
     const row = rows.find(record => record.id === id && record.verification_status === 'verified')
     if (!row) throw new Error(`Missing verified publication example: ${id}`)
-    return `| [${row.program_name}](${row.official_evidence_urls[0]}) | ${fundingLabels[row.funding_type]} | ${summary} |`
+    const schedule = [intake[row.application_status], row.application_deadline].filter(Boolean).join(' · ')
+    return `| [${cell(row.program_name)}](${row.official_evidence_urls[0]}) | ${fundingLabels[row.funding_type]} | ${cell(row.funding_terms)} | ${cell(schedule + '. ' + row.key_requirements + ' ' + row.limitations)} |`
   }).join('\n')
   const count = rows.filter(row => row.verification_status === 'verified').length
   const checked = rows.map(row => row.last_verified).sort().at(-1)
@@ -29,8 +25,8 @@ Start with the kind of help you need. A cash grant can cover eligible project wo
 
 ## Compare current application routes
 
-| Program and evidence | Funding type | Amount, intake and eligibility |
-| --- | --- | --- |
+| Program and evidence | Funding type | Amount | Intake and eligibility |
+| --- | --- | --- | --- |
 ${table}
 
 ## Screen geography and eligibility
