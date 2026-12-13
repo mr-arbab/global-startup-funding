@@ -4,7 +4,7 @@
 
 Start with the kind of help you need. A cash grant can cover eligible project work. Cloud credits reduce a service bill. A loan must be repaid, and accelerator investment can dilute ownership. Choose funding based on how you will use it, then check whether your company location, stage and industry meet the published requirements.
 
-[Open the Startup Funding Finder](https://mr-arbab.github.io/global-startup-funding/) to filter by country, stage, industry, funding type, equity preference and application status. We verified 23 actionable routes in the 2026-12-05 snapshot. The table highlights ten starting points.
+[Open the Startup Funding Finder](https://mr-arbab.github.io/global-startup-funding/) to filter by country, stage, industry, funding type, equity preference and application status. We verified 24 actionable routes in the 2026-12-13 snapshot. The table highlights ten starting points.
 
 ## Compare current application routes
 
