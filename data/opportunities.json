@@ -1039,5 +1039,45 @@
     "last_verified": "2026-12-05",
     "verification_status": "partial",
     "geography_note": "US"
+  },
+  {
+    "id": "creditable-builder-program",
+    "program_name": "Creditable Builder Program (in-kind partnership)",
+    "organization": "Creditable",
+    "funding_type": "venture_investment",
+    "funding_amount_min": null,
+    "funding_amount_max": null,
+    "currency": null,
+    "funding_terms": "Selected builders can receive a funded USD 200/month AI plan, private network access and help applying for startup credits. No cash amount or term is published.",
+    "equity_required": true,
+    "equity_terms": "The proposed partnership is for 7% equity under a separate signed agreement. Applying is free and creates no commitment.",
+    "eligible_countries": [
+      "worldwide"
+    ],
+    "incorporation_requirements": null,
+    "eligible_stages": [
+      "idea",
+      "prototype",
+      "mvp",
+      "early",
+      "growth"
+    ],
+    "eligible_industries": [
+      "all"
+    ],
+    "application_status": "rolling",
+    "application_deadline": null,
+    "application_url": "https://creditable.vc/apply",
+    "official_evidence_urls": [
+      "https://creditable.vc/perks",
+      "https://creditable.vc/builder-partnership",
+      "https://creditable.vc/creditable.json",
+      "https://creditable.vc/apply"
+    ],
+    "key_requirements": "Send a name, email, working title and short project summary with permission to review and contact. A deck is optional.",
+    "limitations": "Selection and separate terms apply. Third-party providers decide credit eligibility and awards. No cash grant or fixed duration is offered on the application page.",
+    "last_verified": "2026-12-13",
+    "verification_status": "verified",
+    "geography_note": "Worldwide intake at any stage. Provider rules vary by credit program."
   }
 ]
